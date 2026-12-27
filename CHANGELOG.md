@@ -3,14 +3,15 @@
 ## 1.2.0 &mdash; 2026-12-27
 
 - Crawled https://ps5-scene-wire.vercel.app/firmware (All topics view) and added 94 verified open-source links
+- Visited each GitHub repository to replace placeholder summaries with real project descriptions
 - Total directory size: 155 verified links across 5 categories:
   - Entrypoints & Loaders (19)
   - Core Toolboxes & Kernel Mods (13)
   - Docs/Trackers/Dev (45)
-  - Backup/Storage/Media (49)
-  - Emulators & Ports (29)
+  - Backup/Storage/Media (48)
+  - Emulators & Ports (30)
 - Firmware filter chips build dynamically from `links.json` (auto-populates as new entries are added)
-- Client-side search, category filter tabs, firmware filter chips
+- Client-side search, category filter tabs with live counts, firmware filter chips
 - Copy-to-clipboard buttons, external-link indicators, status badges
 - Dark-mode, responsive layout, WCAG-aware focus states
 - Disclaimer banner: open-source/documentation links only

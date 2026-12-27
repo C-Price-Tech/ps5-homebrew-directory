@@ -559,7 +559,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Relapse"
+      "notes": "Exploit chain for PS5 7.00 - 13.60"
     },
     {
       "name": "Art Swap",
@@ -568,7 +568,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Art Swap"
+      "notes": "Change any PS5 title's home-screen icon and background with art from SteamGridDB, refresh the home screen via ShadowMountPlus"
     },
     {
       "name": "AstroBotVR2",
@@ -577,7 +577,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: AstroBotVR2"
+      "notes": "Astro Bot Rescue Mission on PS VR2 on a jailbroken PS5"
     },
     {
       "name": "BrowserPS5",
@@ -586,7 +586,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: BrowserPS5"
+      "notes": "Full web browser for the PS5: WebKit with JavaScript JIT, GPU-rendered, DualSense-driven"
     },
     {
       "name": "claudepsftpconnect",
@@ -595,7 +595,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: claudepsftpconnect"
+      "notes": "Jailbroken-PS5 FTP toolkit built with Claude, drivable via agent"
     },
     {
       "name": "Dosyahan",
@@ -604,7 +604,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Dosyahan"
+      "notes": "Browser-based file manager for PS5: NTFS read/write, archives, PKG install, payload launch"
     },
     {
       "name": "GT7 PS5 Online",
@@ -613,7 +613,7 @@
       "fw_range": "7.00 - 13.60",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: GT7 PS5 Online"
+      "notes": "Gran Turismo 7 PS5 online tool"
     },
     {
       "name": "GTA VI Water Sun Fix",
@@ -622,7 +622,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: GTA VI Water Sun Fix"
+      "notes": "GTA VI (PS5): sun-on-water fix when behind clouds"
     },
     {
       "name": "Hush",
@@ -631,7 +631,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Hush"
+      "notes": "Disables PS5 continuous recent-gameplay recording"
     },
     {
       "name": "Kraken Mount",
@@ -640,7 +640,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Kraken Mount"
+      "notes": "Minimalist PS5/PS4 game mounter and Library manager"
     },
     {
       "name": "LEGO Dimensions Virtual Toy Pad",
@@ -649,7 +649,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: LEGO Dimensions Virtual Toy Pad"
+      "notes": "LEGO Dimensions on jailbroken PS5 without Toy Pad: virtual toypad, phone remote"
     },
     {
       "name": "Lineup",
@@ -658,7 +658,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Lineup"
+      "notes": "Arrange PS5 home screen with the controller: lift, carry, drop, pin games"
     },
     {
       "name": "LZ4 Compression",
@@ -667,7 +667,7 @@
       "fw_range": "4.00 - 4.51",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: LZ4 Compression"
+      "notes": "Shrink PS5 games on console with LZ4 asset packs"
     },
     {
       "name": "MaxPack",
@@ -676,7 +676,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: MaxPack"
+      "notes": "PS5 payload that mounts, installs and plays games including .p5z"
     },
     {
       "name": "NASBridge",
@@ -685,16 +685,16 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: NASBridge"
+      "notes": "Native PS5 homebrew app to browse and install games from your NAS"
     },
     {
       "name": "Othervisor",
       "url": "https://github.com/bps2414/othervisor",
-      "category": "Docs/Trackers/Dev",
+      "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Othervisor"
+      "notes": "Play PS VR2 games on homebrew PS5 with Meta Quest headset over Wi-Fi"
     },
     {
       "name": "Parallax Browser",
@@ -703,7 +703,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Parallax Browser"
+      "notes": "Homebrew WebKit browser for jailbroken PS5, with PS VR2 View in VR"
     },
     {
       "name": "PatchDL",
@@ -712,7 +712,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PatchDL"
+      "notes": "Official updates for PS5 and PS4 games from any browser"
     },
     {
       "name": "Prospero Themes",
@@ -721,7 +721,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero Themes"
+      "notes": "Theme manager for PS5 home screen: community themes, apply/restore, USB import"
     },
     {
       "name": "Prospero-SK-LSFG",
@@ -730,7 +730,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero-SK-LSFG"
+      "notes": "2x LSFG frame generation for GTA VI on PS5 with in-game menu"
     },
     {
       "name": "ProsperoMenu",
@@ -739,7 +739,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoMenu"
+      "notes": "Community expandable overlay system for homebrewed PS5"
     },
     {
       "name": "PS Export Bridge",
@@ -748,16 +748,16 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS Export Bridge"
+      "notes": "PS5 payload exporting games, trophies, captures to Home Assistant and Prometheus"
     },
     {
       "name": "PS5 Backport GUI",
       "url": "https://github.com/kerrdec97/PS5-Backport-GUI",
-      "category": "Backup/Storage/Media",
+      "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Backport GUI"
+      "notes": "PS5 Backport testing beta for Windows, Linux and macOS"
     },
     {
       "name": "PS5 Cleanup",
@@ -766,7 +766,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Cleanup"
+      "notes": "Clean up a jailbroken PS5 like new, no reinstall"
     },
     {
       "name": "PS5 Home Assistant",
@@ -775,7 +775,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Home Assistant"
+      "notes": "Jailbroken PS5 as Home Assistant device: temperatures, power, FPS, game over MQTT"
     },
     {
       "name": "PS5 Home Assistant Bridge",
@@ -784,7 +784,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Home Assistant Bridge"
+      "notes": "PS5 payload connecting console to Home Assistant"
     },
     {
       "name": "PS5 Homebrew Tools",
@@ -793,7 +793,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Homebrew Tools"
+      "notes": "Diagnostic payloads and host tools for PS5 homebrew"
     },
     {
       "name": "PS5 Medic",
@@ -802,7 +802,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Medic"
+      "notes": "PS5 Medic: check-up, diagnosis and safe repair for jailbroken PS5"
     },
     {
       "name": "PS5 OLED Protector",
@@ -811,7 +811,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 OLED Protector"
+      "notes": "OLED burn-in protection for jailbroken PS5s"
     },
     {
       "name": "PS5 Reborn",
@@ -820,16 +820,16 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Reborn"
+      "notes": "Restore native PSN features on jailbroken PS5"
     },
     {
       "name": "PS5 Switch",
       "url": "https://github.com/m7md301/ps5switch",
-      "category": "Docs/Trackers/Dev",
+      "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Switch"
+      "notes": "Switch between installed PS5 titles from a web page"
     },
     {
       "name": "PS5 Sync Clock",
@@ -838,25 +838,25 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Sync Clock"
+      "notes": "Payload for sync time with NTP support"
     },
     {
       "name": "ps5-dev-dumper",
       "url": "https://github.com/geodox/ps5-dev-dumper",
-      "category": "Backup/Storage/Media",
-      "fw_range": "Multiple (see repo)",
-      "status": "active",
-      "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-dev-dumper"
-    },
-    {
-      "name": "ps5-discord-rpc",
-      "url": "https://github.com/percdotdev/ps5-discord-rpc",
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-discord-rpc"
+      "notes": "Interactive on-console file dumper for PS5 homebrew development"
+    },
+    {
+      "name": "ps5-discord-rpc",
+      "url": "https://github.com/percdotdev/ps5-discord-rpc",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Standalone PS5 payload showing running game on Discord profile"
     },
     {
       "name": "ps5-fsr-framegen",
@@ -865,7 +865,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-fsr-framegen"
+      "notes": "AMD FSR 3 frame generation injected into running game on jailbroken PS5"
     },
     {
       "name": "ps5-solobridge",
@@ -874,34 +874,34 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-solobridge"
+      "notes": "PS5 game + system audio on Focusrite Scarlett Solo over USB"
     },
     {
       "name": "ps5-usb-vol-max",
       "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max",
-      "category": "Docs/Trackers/Dev",
-      "fw_range": "Multiple (see repo)",
-      "status": "active",
-      "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-usb-vol-max"
-    },
-    {
-      "name": "ps5-vrr-unlock",
-      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
-      "category": "Docs/Trackers/Dev",
-      "fw_range": "Multiple (see repo)",
-      "status": "active",
-      "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-vrr-unlock"
-    },
-    {
-      "name": "PS5LM",
-      "url": "https://github.com/cobanov/PS5LM",
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5LM"
+      "notes": "PS5 payload fixing quiet USB headsets and UAC1 DACs"
+    },
+    {
+      "name": "ps5-vrr-unlock",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Unlocks PS5 VRR for FreeSync monitors over HDMI 2.0"
+    },
+    {
+      "name": "PS5LM",
+      "url": "https://github.com/cobanov/PS5LM",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "llama.cpp on jailbroken PS5: run GGUF models natively"
     },
     {
       "name": "PS5Rec",
@@ -910,7 +910,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5Rec"
+      "notes": "Native PS5 gameplay and screen recorder payload"
     },
     {
       "name": "Restart Dashboard",
@@ -919,7 +919,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Restart Dashboard"
+      "notes": "Remote dashboard recovery payload for PS5 Payload Manager"
     },
     {
       "name": "SoundBridge",
@@ -928,7 +928,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SoundBridge"
+      "notes": "Stream PS5 game audio to PC headset with ~50ms delay"
     },
     {
       "name": "Stream8",
@@ -937,16 +937,16 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Stream8"
+      "notes": "Experimental PS5 hardware H.264 browser streaming payload for FW 13.60"
     },
     {
       "name": "TabShifter",
       "url": "https://github.com/xvvulcanvx/PS5-TabShifter",
-      "category": "Docs/Trackers/Dev",
+      "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: TabShifter"
+      "notes": "Move apps between Games/Media tabs, hide offline PSN bloatware"
     },
     {
       "name": "Tailscale PS5",
@@ -955,7 +955,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Tailscale PS5"
+      "notes": "Tailscale on jailbroken PS5: native tsnet node via patched Go runtime"
     },
     {
       "name": "Trofy",
@@ -964,7 +964,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Trofy"
+      "notes": "PS5 homebrew for browsing game library, playtime and trophy progress"
     },
     {
       "name": "UniMount",
@@ -973,7 +973,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: UniMount"
+      "notes": "UniMount: one PS5 mount payload for game folders, disk images, .pkg files"
     },
     {
       "name": "Virtual Infinity Portal",
@@ -982,7 +982,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Virtual Infinity Portal"
+      "notes": "Play Disney Infinity 2.0 and 3.0 on jailbroken PS5 without physical base"
     },
     {
       "name": "WelcomeHubActivator",
@@ -991,7 +991,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: WelcomeHubActivator"
+      "notes": "PS5 ELF payload that enables the Welcome Hub"
     },
     {
       "name": "Jobee\u2019sLair",
@@ -1000,7 +1000,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Jobee\u2019sLair"
+      "notes": "Standalone PS5 homebrew indexer and media framework"
     },
     {
       "name": "PS5 Nano Store",
@@ -1009,7 +1009,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Nano Store"
+      "notes": "On-console PS5 homebrew shortcut store and offline WebKit payload launchers"
     },
     {
       "name": "EglantinePS5",
@@ -1018,7 +1018,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: EglantinePS5"
+      "notes": "Experimental Nintendo Switch 2 emulator port for PS5"
     },
     {
       "name": "KB-RPCS3",
@@ -1027,7 +1027,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: KB-RPCS3"
+      "notes": "Unofficial RPCS3 port for PS5 \u2014 run PS3 games as native homebrew"
     },
     {
       "name": "Porpoise",
@@ -1036,7 +1036,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Porpoise"
+      "notes": "Native GameCube and Wii emulator for jailbroken PS5, powered by Dolphin"
     },
     {
       "name": "ProsperoEden",
@@ -1045,7 +1045,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoEden"
+      "notes": "Experimental Eden port for PS5"
     },
     {
       "name": "ProsperoEden Encore",
@@ -1054,7 +1054,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoEden Encore"
+      "notes": "ProsperoEden Encore Switch 1 + 2 emulator PS5 FW 13.60"
     },
     {
       "name": "PS5-ECAM",
@@ -1063,7 +1063,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5-ECAM"
+      "notes": "All-in-one emulator for PS5 homebrew: Wii U, 3DS, DS, Switch, GameCube, Wii"
     },
     {
       "name": "PS5X360",
@@ -1072,7 +1072,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5X360"
+      "notes": "Experimental Xbox 360 emulator for PS5 built on Xenia Canary"
     },
     {
       "name": "PSXS5",
@@ -1081,7 +1081,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSXS5"
+      "notes": "PlayStation 1 emulator natively on jailbroken PS5, based on PCSX-ReARMed"
     },
     {
       "name": "SwanStationPS5",
@@ -1090,7 +1090,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SwanStationPS5"
+      "notes": "PlayStation 1 emulator natively on jailbroken PS5, based on SwanStation"
     },
     {
       "name": "A2 Racer II",
@@ -1099,7 +1099,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: A2 Racer II"
+      "notes": "A2 Racer II as a native PS5 homebrew title"
     },
     {
       "name": "Conker's Bad Fur Day: Recompiled",
@@ -1108,7 +1108,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Conker's Bad Fur Day: Recompiled"
+      "notes": "Conker's Bad Fur Day: Recompiled as a native PS5 homebrew title"
     },
     {
       "name": "DevilutionX",
@@ -1117,7 +1117,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: DevilutionX"
+      "notes": "DevilutionX for PS5: installed title with controller, keyboard and mouse"
     },
     {
       "name": "DK64 Rekongpiled",
@@ -1126,7 +1126,7 @@
       "fw_range": "4.00 - 4.51",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: DK64 Rekongpiled"
+      "notes": "DK64: Rekongpiled ported to PS5 as native homebrew"
     },
     {
       "name": "Doom 3 BFG",
@@ -1135,7 +1135,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Doom 3 BFG"
+      "notes": "Doom 3 BFG Edition on PS5: RBDoom3BFG on Vulkan"
     },
     {
       "name": "Echoes of Wisdom PS5 Recomp",
@@ -1144,7 +1144,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Echoes of Wisdom PS5 Recomp"
+      "notes": "Native PS5 static recompilation of Zelda: Echoes of Wisdom"
     },
     {
       "name": "Forgotten Warrior Remastered",
@@ -1153,7 +1153,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Forgotten Warrior Remastered"
+      "notes": "Native PS5 port of Forgotten Warrior Remastered"
     },
     {
       "name": "Frequency Remaster",
@@ -1162,7 +1162,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Frequency Remaster"
+      "notes": "FreQuency (PS2, 2001) rebuilt natively for PS5 homebrew"
     },
     {
       "name": "Green Hat Boy (OoT)",
@@ -1171,7 +1171,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Green Hat Boy (OoT)"
+      "notes": "Emulator test builds, patches and test logs for jailbroken PS5"
     },
     {
       "name": "Monster Hunter Generations Ultimate",
@@ -1180,7 +1180,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Monster Hunter Generations Ultimate"
+      "notes": "Monster Hunter Generations Ultimate native PS5 port"
     },
     {
       "name": "NFS Most Wanted (2005)",
@@ -1189,7 +1189,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: NFS Most Wanted (2005)"
+      "notes": "EA Black Box Need for Speed games as homebrew apps on jailbroken PS5"
     },
     {
       "name": "OpenMCM2 for PS5",
@@ -1198,7 +1198,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: OpenMCM2 for PS5"
+      "notes": "OpenMCM2 for PS5"
     },
     {
       "name": "Rush 2 Recompiled",
@@ -1207,7 +1207,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Rush 2 Recompiled"
+      "notes": "Rush 2 Recompiled as a native PS5 title"
     },
     {
       "name": "Super Mario Sunshine",
@@ -1216,7 +1216,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Super Mario Sunshine"
+      "notes": "Super Mario Sunshine on PS5: homebrew port"
     },
     {
       "name": "Super Mario World PS5",
@@ -1225,7 +1225,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Super Mario World PS5"
+      "notes": "Native Super Mario World port for jailbroken PS5"
     },
     {
       "name": "SuperTuxKart",
@@ -1234,7 +1234,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SuperTuxKart"
+      "notes": "SuperTuxKart 1.5 ported to native PS5 homebrew"
     },
     {
       "name": "Turtles in Time PS5",
@@ -1243,7 +1243,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Turtles in Time PS5"
+      "notes": "Teenage Mutant Ninja Turtles IV: Turtles in Time - PS5 homebrew port, 4K/60, true 16:9"
     },
     {
       "name": "Wave Race 64 Recompiled",
@@ -1252,7 +1252,7 @@
       "fw_range": "4.00 - 4.51",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Wave Race 64 Recompiled"
+      "notes": "Wave Race 64: Recompiled as a native PS5 title"
     },
     {
       "name": "Wind Waker HD",
@@ -1261,7 +1261,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Wind Waker HD"
+      "notes": "Unofficial PS5 homebrew port of ZeldaWWHDRecomp"
     },
     {
       "name": "Ghost Play",
@@ -1270,7 +1270,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Ghost Play"
+      "notes": "Media player for jailbroken PS5: files, shares, media servers, IPTV and torrents"
     },
     {
       "name": "Jelly5",
@@ -1279,7 +1279,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Jelly5"
+      "notes": "Native Jellyfin and Emby client for jailbroken PS5"
     },
     {
       "name": "Nuvio PS5",
@@ -1288,7 +1288,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Nuvio PS5"
+      "notes": "Nuvio as a PS5 app with native 4K HDR player"
     },
     {
       "name": "PlayPod",
@@ -1297,7 +1297,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PlayPod"
+      "notes": "SMB music player for jailbroken PS5"
     },
     {
       "name": "Prospero Hi-Fi",
@@ -1306,7 +1306,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero Hi-Fi"
+      "notes": "Music Player for homebrew PS5 with lossless audio focus"
     },
     {
       "name": "PSBox Cloud Gaming",
@@ -1315,7 +1315,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSBox Cloud Gaming"
+      "notes": "Xbox Cloud Gaming app for PS5 Homebrew"
     },
     {
       "name": "PSCapture",
@@ -1324,7 +1324,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSCapture"
+      "notes": "Turn jailbroken PS5 into a capture card on your PC"
     },
     {
       "name": "RE7-PSVR2",
@@ -1333,7 +1333,7 @@
       "fw_range": "7.00 - 13.60",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: RE7-PSVR2"
+      "notes": "Play RESIDENT EVIL 7 biohazard in PS VR2 on jailbroken PS5"
     },
     {
       "name": "twitch-ng",
@@ -1342,7 +1342,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: twitch-ng"
+      "notes": "Stream jailbroken PS5 to Twitch and YouTube from console itself"
     },
     {
       "name": "XPS5",
@@ -1351,16 +1351,16 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: XPS5"
+      "notes": "X (Twitter) as a native app for jailbroken PS5"
     },
     {
       "name": "Linux Flasher",
       "url": "https://github.com/abrocoma/PS5-Linux-Flasher",
-      "category": "Backup/Storage/Media",
+      "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Linux Flasher"
+      "notes": "Flash Linux to USB drive from PS5 itself"
     },
     {
       "name": "Playden",
@@ -1369,25 +1369,25 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Playden"
+      "notes": "Play Steam library Windows games on jailbroken PS5"
     },
     {
       "name": "pLinux5-NG",
       "url": "https://github.com/pLabs5/pLinux5-NG",
-      "category": "Backup/Storage/Media",
+      "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: pLinux5-NG"
+      "notes": "PS5 Linux for high FW's"
     },
     {
       "name": "ps5-linux-tuning",
       "url": "https://github.com/fs0ciety404/ps5-linux-tuning",
-      "category": "Backup/Storage/Media",
+      "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-linux-tuning"
+      "notes": "System-level tuning and fixes for PS5 running Linux"
     },
     {
       "name": "WinBrew 11",
@@ -1396,7 +1396,7 @@
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "verified_date": "2026-12-27",
-      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: WinBrew 11"
+      "notes": "PS5 homebrew desktop with Windows 11-inspired interface"
     }
   ],
   "needs_verification": []
