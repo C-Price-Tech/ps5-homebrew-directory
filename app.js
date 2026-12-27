@@ -1,0 +1,157 @@
+/* PS5 Homebrew & Mods Directory &mdash; app.js */
+
+(function () {
+  "use strict";
+
+  const linksEl = document.getElementById("results");
+  const listEl = document.querySelector(".link-list");
+  const emptyEl = document.getElementById("empty-state");
+  const searchInput = document.getElementById("search");
+  const tabBtns = document.querySelectorAll(".tab-btn");
+  const chipBtns = document.querySelectorAll(".chip");
+
+  let links = [];
+  let state = {
+    search: "",
+    category: "all",
+    firmware: "all"
+  };
+
+  function escapeHtml(text) {
+    const div = document.createElement("div");
+    div.textContent = text;
+    return div.innerHTML;
+  }
+
+  function badgeClass(status) {
+    switch (status) {
+      case "active": return "badge-active";
+      case "beta": return "badge-beta";
+      case "alpha": return "badge-alpha";
+      case "discontinued": return "badge-discontinued";
+      default: return "badge-active";
+    }
+  }
+
+  function matches(link) {
+    const haystack = (
+      link.name + " " + link.notes + " " + link.category
+    ).toLowerCase();
+    const searchOk = state.search === "" || haystack.includes(state.search.toLowerCase());
+    const catOk = state.category === "all" || link.category === state.category;
+    const fwOk = state.firmware === "all" || link.fw_range === state.firmware;
+    return searchOk && catOk && fwOk;
+  }
+
+  function render() {
+    const filtered = links.filter(matches);
+    listEl.innerHTML = "";
+
+    if (filtered.length === 0) {
+      emptyEl.hidden = false;
+      return;
+    }
+    emptyEl.hidden = true;
+
+    const frag = document.createDocumentFragment();
+
+    filtered.forEach(function (link) {
+      const item = document.createElement("li");
+      item.className = "link-item";
+      item.setAttribute("role", "listitem");
+
+      const name = escapeHtml(link.name);
+      const url = escapeHtml(link.url);
+      const category = escapeHtml(link.category);
+      const fw = escapeHtml(link.fw_range);
+      const statusClass = badgeClass(link.status);
+      const statusLabel = (link.status || "active").charAt(0).toUpperCase() + (link.status || "active").slice(1);
+      const notes = escapeHtml(link.notes);
+      const verified = escapeHtml(link.verified_date || "");
+
+      item.innerHTML =
+        '<div class="link-head">' +
+        '<a class="link-name" href="' + url + '" target="_blank" rel="noopener noreferrer">' + name + '</a>' +
+        '<div class="link-meta">' +
+        '<span class="badge ' + statusClass + '">' + statusLabel + '</span>' +
+        '<span class="fw-range">' + fw + '</span>' +
+        '<span class="cat">' + category + '</span>' +
+        '<span class="verified">Verified ' + verified + '</span>' +
+        '</div>' +
+        '<p class="link-notes" style="margin-top:6px;font-size:0.9rem;color:var(--text-dim);">' + notes + '</p>' +
+        '</div>' +
+        '<a class="link-url" href="' + url + '" target="_blank" rel="noopener noreferrer">' + url.replace(/^https?:\/\//, "") + '</a>' +
+        '<div class="link-actions">' +
+        '<button type="button" class="icon-btn copy-btn" title="Copy URL" aria-label="Copy ' + name + ' URL to clipboard">' +
+        '<span class="copy-text">&copy;</span>' +
+        '<span class="copy-check">&#10003;</span>' +
+        '</button>' +
+        '</div>';
+
+      frag.appendChild(item);
+
+      const copyBtn = item.querySelector(".copy-btn");
+      copyBtn.addEventListener("click", function () {
+        navigator.clipboard.writeText(link.url).then(function () {
+          copyBtn.classList.add("copied");
+          copyBtn.setAttribute("aria-checked", "true");
+          setTimeout(function () {
+            copyBtn.classList.remove("copied");
+            copyBtn.setAttribute("aria-checked", "false");
+          }, 1400);
+        }, function () {
+          /* clipboard denied &mdash; silent fallback */
+        });
+      });
+    });
+
+    listEl.appendChild(frag);
+  }
+
+  function loadLinks() {
+    fetch("links.json")
+      .then(function (resp) {
+        if (!resp.ok) throw new Error("Failed to load links.json");
+        return resp.json();
+      })
+      .then(function (data) {
+        links = Array.isArray(data.links) ? data.links : [];
+        render();
+      })
+      .catch(function (err) {
+        listEl.innerHTML = "";
+        emptyEl.hidden = false;
+        emptyEl.textContent = "Failed to load links directory.";
+        console.error(err);
+      });
+  }
+
+  searchInput.addEventListener("input", function (e) {
+    state.search = e.target.value;
+    render();
+  });
+
+  tabBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      tabBtns.forEach(function (b) {
+        b.classList.remove("active");
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.classList.add("active");
+      btn.setAttribute("aria-selected", "true");
+      state.category = btn.getAttribute("data-category");
+      render();
+    });
+  });
+
+  chipBtns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      chipBtns.forEach(function (b) { b.classList.remove("active"); });
+      btn.classList.add("active");
+      state.firmware = btn.getAttribute("data-fw");
+      render();
+    });
+  });
+
+  loadLinks();
+})();

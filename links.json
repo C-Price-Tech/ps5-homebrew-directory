@@ -1,0 +1,269 @@
+{
+  "version": "1.0.0",
+  "verified_date": "2026-12-27",
+  "description": "Directory of open-source PS5 homebrew, mods, emulators, ports, and documentation links only. No piracy, warez, or BIOS dumps.",
+  "links": [
+    {
+      "name": "Relapse Exploit",
+      "url": "https://github.com/manos555555/Relapse-Exploit",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "7.00 - 13.60",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "PS5 kernel exploit with offline support. Browser and kernel chain by ntfargo. Recommended first entry point for supported firmware."
+    },
+    {
+      "name": "ps5-14xx-host (ElNino)",
+      "url": "https://github.com/Edigax/ps5-14xx-host",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "14.00 - 14.42",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Minimal AutoStart WebKit & kernel exploit host. Standalone offline PS5 14.xx WebKit AutoLoader. Rebuilt on upstream BreadJS/elnino & itsPLK/ps5-webkit-autoloader."
+    },
+    {
+      "name": "elfldr",
+      "url": "https://github.com/ps5-payload-dev/elfldr",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "All (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Resident userland background ELF loader daemon (port 9021). First hop for sending payloads to a jailbroken PS5."
+    },
+    {
+      "name": "ps5-hen",
+      "url": "https://github.com/cragson/ps5-hen",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "1.00 - 4.51",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Homebrew Enabler based on an HV exploit chain. Defeats the Hypervisor on firmware <= 4.51. Requires PS5 Payload SDK."
+    },
+    {
+      "name": "Byepervisor-Reborn",
+      "url": "https://github.com/PS5Dev/Byepervisor-Reborn",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "6.xx - 13.60",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Public HV exploit for PS5. Part of the PS5Dev research & development organization."
+    },
+    {
+      "name": "etaHEN",
+      "url": "https://github.com/etaHEN/etaHEN",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo releases)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "AIO Homebrew enabler payload. GPL-3.0. Includes Toolbox, plugins, Kstuff, FTP and payload support."
+    },
+    {
+      "name": "onionHEN",
+      "url": "https://github.com/aydencharles/onionHEN",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo releases)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Modular PS5 payload stack combining system preparation, ShellUI Toolbox, payload management, game overlays, cheats, and runtime services."
+    },
+    {
+      "name": "ElKerninoStuff (kstuff-ng-14.xx)",
+      "url": "https://github.com/Fenix46/kstuff-ng-14.xx",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "14.xx",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Community continuation of kstuff-ng. FPKG support, FSELF loading, integrated rest-mode handling. Requires existing exploit and compatible payload loader."
+    },
+    {
+      "name": "HyperHEN",
+      "url": "https://github.com/Michele-M-Media/HYPERHEN",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo firmware profiles)",
+      "status": "beta",
+      "verified_date": "2026-12-27",
+      "notes": "Modular all-in-one HEN and Toolbox for PS5. Integration project built on upstream onionHEN, GoldHEN, and PS5 Payload SDK ancestry."
+    },
+    {
+      "name": "nexHEN",
+      "url": "https://github.com/ItsJokerZz/nexHEN",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "PS5: any with kernel exploit / PS4: 4.74-14.04",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "One homebrew enabler for PS4 and PS5 with native toolbox, instant plugins, cheats, and patches. GPL-3.0."
+    },
+    {
+      "name": "LakeSnes",
+      "url": "https://github.com/ps5-payload-dev/LakeSnes",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "SNES emulator in C. Part of the ps5-payload-dev userland development organization."
+    },
+    {
+      "name": "yquake2",
+      "url": "https://github.com/ps5-payload-dev/yquake2",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Yamagi Quake II client port for PS5. Native home-screen app."
+    },
+    {
+      "name": "FBNeo PS5",
+      "url": "https://github.com/MisterTemaki/fbneo-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "FinalBurn Neo arcade emulator port for PS5 as a native home-screen app. Arcade games only, distributed without ROMs."
+    },
+    {
+      "name": "LUAp0rt",
+      "url": "https://github.com/TheNxtBigThing8/LUAp0rt",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Reusable runtime and multi-system emulation platform for PS5. GBA, SNES, PS1, and N64 from a USB drive. GPLv2+."
+    },
+    {
+      "name": "RetroArch PS5",
+      "url": "https://github.com/mihawk-99/PS5_RetroArch",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Native RetroArch homebrew title for jailbroken PS5. Supports 35 cores & 44 systems with Vulkan graphics."
+    },
+    {
+      "name": "PS5 SDL",
+      "url": "https://github.com/ps5-payload-dev/SDL",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "PS5 port of Simple DirectMedia Layer 2.0. zlib license. Foundation for GUI homebrew ports."
+    },
+    {
+      "name": "ps5upload",
+      "url": "https://github.com/phantomptr/ps5upload",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Send games, apps and homebrew to a jailbroken PS5 and manage the console from computer, phone or browser. Free and open source."
+    },
+    {
+      "name": "ps5-app-dumper",
+      "url": "https://github.com/EchoStretch/ps5-app-dumper",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Utility to dump PS5 application files from pfsmnt to connected USB storage. Web interface controls the dump over the network."
+    },
+    {
+      "name": "ShadowMountPlus",
+      "url": "https://github.com/drakmor/ShadowMountPlus",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "beta",
+      "verified_date": "2026-12-27",
+      "notes": "Fully automated background Auto-Mounter payload. Detects, mounts, and installs game backups from internal or external storage. UFS, exFAT, PFS support."
+    },
+    {
+      "name": "ftpsrv",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Simple FTP server for jailbroken PS4s and PS5s. Accepts connections on port 2121."
+    },
+    {
+      "name": "ps5-payloads-mirror",
+      "url": "https://itsplk.github.io/ps5-payloads-mirror/",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Automated mirror of useful PS5 payloads (nanoDNS, ps5-dump-forge, ShadowMountPlus, ftpsrv, PKG-Manager, ps5-app-dumper, etc.)."
+    },
+    {
+      "name": "Garlic Save Manager",
+      "url": "https://damota.me/payloads-repository/",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Jailbroken PS5 (loader-dependent)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "PS5 save decrypt/encrypt/browse utility with embedded web UI on port 8082. Third-party payload source for PS5 Payload Manager."
+    },
+    {
+      "name": "PS5Dev",
+      "url": "https://github.com/PS5Dev",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "N/A",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "PS5 Research & Development organization. Hosts Byepervisor, PS5-UMTX-Jailbreak, PS5SDK, ps5-wiki."
+    },
+    {
+      "name": "PS5SDK",
+      "url": "https://github.com/PS5Dev/PS5SDK",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "N/A",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "SDK to build payloads/ELF files compatible with the PS5 WebKit+Kernel Exploit chain loader. GPL-2.0."
+    },
+    {
+      "name": "ps5-payload-dev/sdk",
+      "url": "https://github.com/ps5-payload-dev/sdk",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "N/A",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Core open-source userland C SDK, libc stubs, and linker scripts for PS5 payload development. GPL-3.0."
+    },
+    {
+      "name": "scenegaming PS5 Firmware Tracker",
+      "url": "https://scenegaming.com/en/firmware",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "All PS5 firmware",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Firmware tracker showing versions and exploits for PS5 and other consoles. Tracks public exploit status by firmware range."
+    },
+    {
+      "name": "psjailbreakinfo",
+      "url": "https://the23aces.github.io/psjailbreakinfo/",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "All PS5 firmware",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "PS4 & PS5 Firmware Checker. Documents homebrew routes, available methods, and sources per firmware."
+    },
+    {
+      "name": "ps5-homebrew-starter",
+      "url": "https://github.com/MiladRTX/ps5-homebrew-starter",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Guide to make your first PS5 payload and app. Everything builds and runs. Includes elfldr, Payload Manager, ShadowMountPlus, ftpsrv references."
+    },
+    {
+      "name": "PS5 14.10 Research",
+      "url": "https://github.com/ZigZagBoi1/PS5-14.10-Research",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "14.00 - 14.10",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Open-source PS5 14.00 Kernel R/W jailbreak research. Full homebrew enablement driven from console-dumped artifacts. No vendor dumps committed."
+    }
+  ],
+  "needs_verification": []
+}
