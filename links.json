@@ -263,6 +263,294 @@
       "status": "active",
       "verified_date": "2026-12-27",
       "notes": "Open-source PS5 14.00 Kernel R/W jailbreak research. Full homebrew enablement driven from console-dumped artifacts. No vendor dumps committed."
+    },
+    {
+      "name": "Y2JB",
+      "url": "https://github.com/Gezine/Y2JB",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "PS5 jailbreak payload by Gezine. Releases page shows v1.6.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "LegacyJB",
+      "url": "https://github.com/Phoenixx1202/LegacyJB",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "14.42",
+      "status": "active",
+      "notes": "Jailbreak service targeting firmware 14.42 by Phoenixx1202.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "nanoDNS",
+      "url": "https://github.com/drakmor/nanoDNS",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "DNS payload for PS5 by drakmor. Release v0.4a.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5-LiteJB",
+      "url": "https://github.com/Edigax/PS5-LiteJB",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Lightweight PS5 jailbreak by Edigax. Release v1.0.3.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-webkit-autoloader",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "beta",
+      "notes": "WebKit AutoLoader for PS5 by itsPLK. Pre-release v0.9.1.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-y2jb-autoloader",
+      "url": "https://github.com/itsPLK/ps5-y2jb-autoloader",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Y2JB AutoLoader for PS5 by itsPLK. Release v1.2.0.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Byepervisor",
+      "url": "https://github.com/PS5Dev/Byepervisor",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Public HV exploit for PS5 by PS5Dev organization. Separate repo from Byepervisor-Reborn.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5-Lapy-JB-Daemon",
+      "url": "https://github.com/ArkSama/PS5-Lapy-JB-Daemon",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "PS5 Jailbreak daemon by ArkSama.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-blu-point-autoloader",
+      "url": "https://github.com/Darkatek7/ps5-blu-point-autoloader",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "BLU point AutoLoader for PS5 by Darkatek7.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-firmware-pin",
+      "url": "https://github.com/lvndry/ps5-firmware-pin",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Firmware pinning utility for PS5 by lvndry.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "remote_lua_loader",
+      "url": "https://github.com/shahrilnet/remote_lua_loader",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Remote Lua Loader for PS5 by shahrilnet.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-payload-portal",
+      "url": "https://github.com/mja00/ps5-payload-portal",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Payload portal for PS5 by mja00.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "MaxHEN",
+      "url": "https://github.com/EzioRamesha/MaxHEN",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Unified PS5 and PS4 Homebrew Enabler by EzioRamesha. Release v1.0.303.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "kstuff-lite (EchoStretch)",
+      "url": "https://github.com/EchoStretch/kstuff-lite",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Lightweight kstuff for PS5 by EchoStretch. Release v1.11.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "kstuff-lite (drakmor)",
+      "url": "https://github.com/drakmor/kstuff-lite",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "beta",
+      "notes": "drakmor's fork of kstuff-lite. Test release 1.2-dr-test2.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "kstuff",
+      "url": "https://github.com/EchoStretch/kstuff",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Kernel stuff (kstuff) for PS5 by EchoStretch. Release v1.6.7.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ppr-patch",
+      "url": "https://github.com/drakmor/ppr-patch",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "PPR patch for PS5 by drakmor.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Hen-Companion",
+      "url": "https://github.com/iPedriNNz/Hen-Companion",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "HEN companion tool for PS5 by iPedriNNz.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PLM-Repository",
+      "url": "https://github.com/hiddenkernellab/PLM-Repository",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Payload Loader Manager repository by hiddenkernellab.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "veyra-manager",
+      "url": "https://github.com/odevnicolas/veyra-manager",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Veyra manager for PS5 by odevnicolas.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-ddd-bypass",
+      "url": "https://github.com/Gl0ttis/ps5-ddd-bypass",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "DDD bypass for PS5 by Gl0ttis.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "GoW-Ascension-PS5",
+      "url": "https://github.com/iHaiDeeZ/GoW-Ascension-PS5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "God of War: Ascension port for PS5 by iHaiDeeZ.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "YTune",
+      "url": "https://github.com/Tonitsu-oss/YTune",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "YTune media player for PS5 by Tonitsu-oss.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Prospero",
+      "url": "https://github.com/RiggySix/Prospero",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Prospero store/manager for PS5 by RiggySix.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Prospero-Sender-Ultra-CN",
+      "url": "https://github.com/lzq960605/Prospero-Sender-Ultra-CN",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Prospero sender utility (CN build) by lzq960605.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Todo-en-UNO",
+      "url": "https://github.com/LenonART/Todo-en-UNO",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Multi-tool all-in-one for PS5 by LenonART.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "freedom-network",
+      "url": "https://github.com/GronedWaffel/freedom-network",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "Freedom network utility for PS5 by GronedWaffel.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5 14.00 Jailbreak Research",
+      "url": "https://github.com/logicalpeyote777/ps5-14.00-jailbreak-research",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "14.00",
+      "status": "active",
+      "notes": "PS5 14.00 jailbreak research by logicalpeyote777.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5 Jailbreak 14.00 Research (devopscodepro)",
+      "url": "https://github.com/devopscodepro/ps5-jailbreak-14.00-research",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "14.00",
+      "status": "active",
+      "notes": "PS5 14.00 jailbreak research by devopscodepro.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5 14.10 Jailbreak Research",
+      "url": "https://github.com/pastawithpesto/PS5-14.10-Jailbreak-Research",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "14.10",
+      "status": "active",
+      "notes": "PS5 14.10 jailbreak research by pastawithpesto.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-14.23-kernel-rw",
+      "url": "https://github.com/Blitzedzz-3/ps5-14.23-kernel-rw",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "14.23",
+      "status": "active",
+      "notes": "PS5 14.23 kernel read/write research by Blitzedzz-3.",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "LOK-X",
+      "url": "https://github.com/tekinberkay53-pixel/LOK-X",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "notes": "LOK-X project by tekinberkay53-pixel.",
+      "verified_date": "2026-12-27"
     }
   ],
   "needs_verification": []

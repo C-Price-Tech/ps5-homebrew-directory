@@ -8,7 +8,6 @@
   const emptyEl = document.getElementById("empty-state");
   const searchInput = document.getElementById("search");
   const tabBtns = document.querySelectorAll(".tab-btn");
-  const chipBtns = document.querySelectorAll(".chip");
 
   let links = [];
   let state = {
@@ -116,6 +115,7 @@
       })
       .then(function (data) {
         links = Array.isArray(data.links) ? data.links : [];
+        renderFirmwareChips();
         render();
       })
       .catch(function (err) {
@@ -124,6 +124,31 @@
         emptyEl.textContent = "Failed to load links directory.";
         console.error(err);
       });
+  }
+
+  function renderFirmwareChips() {
+    const group = document.querySelector(".firmware-chips");
+    // Preserve the "All firmware" button
+    const allBtn = group.querySelector('[data-fw="all"]');
+    const fwValues = Array.from(new Set(links.map(function (l) { return l.fw_range; }))).sort();
+    group.innerHTML = "";
+    group.appendChild(allBtn);
+    fwValues.forEach(function (fw) {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip";
+      btn.setAttribute("data-fw", fw);
+      btn.textContent = fw === "N/A" ? "N/A" : fw;
+      group.appendChild(btn);
+    });
+    group.querySelectorAll(".chip").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        group.querySelectorAll(".chip").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        state.firmware = btn.getAttribute("data-fw");
+        render();
+      });
+    });
   }
 
   searchInput.addEventListener("input", function (e) {
@@ -140,15 +165,6 @@
       btn.classList.add("active");
       btn.setAttribute("aria-selected", "true");
       state.category = btn.getAttribute("data-category");
-      render();
-    });
-  });
-
-  chipBtns.forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      chipBtns.forEach(function (b) { b.classList.remove("active"); });
-      btn.classList.add("active");
-      state.firmware = btn.getAttribute("data-fw");
       render();
     });
   });
