@@ -375,7 +375,7 @@
     {
       "name": "MaxHEN",
       "url": "https://github.com/EzioRamesha/MaxHEN",
-      "category": "Core Toolboxes & Kernel Mods",
+      "category": "Entrypoints & Loaders",
       "fw_range": "Multiple (see repo)",
       "status": "active",
       "notes": "Unified PS5 and PS4 Homebrew Enabler by EzioRamesha. Release v1.0.303.",
@@ -551,6 +551,852 @@
       "status": "active",
       "notes": "LOK-X project by tekinberkay53-pixel.",
       "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Relapse",
+      "url": "https://github.com/ntfargo/Relapse-Exploit",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Relapse"
+    },
+    {
+      "name": "Art Swap",
+      "url": "https://github.com/griches/PS5_ArtSwap",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Art Swap"
+    },
+    {
+      "name": "AstroBotVR2",
+      "url": "https://github.com/theghostonline1/AstroBotVR2",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: AstroBotVR2"
+    },
+    {
+      "name": "BrowserPS5",
+      "url": "https://github.com/ramalhoboss/BrowserPS5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: BrowserPS5"
+    },
+    {
+      "name": "claudepsftpconnect",
+      "url": "https://github.com/katze6628/claudepsftpconnect",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: claudepsftpconnect"
+    },
+    {
+      "name": "Dosyahan",
+      "url": "https://github.com/r00tastic/dosyahan",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Dosyahan"
+    },
+    {
+      "name": "GT7 PS5 Online",
+      "url": "https://github.com/theghostonline1/GT7-PS5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "7.00 - 13.60",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: GT7 PS5 Online"
+    },
+    {
+      "name": "GTA VI Water Sun Fix",
+      "url": "https://github.com/Diner0l/GTA6-Water-Sun-Fix",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: GTA VI Water Sun Fix"
+    },
+    {
+      "name": "Hush",
+      "url": "https://github.com/disco-trooper/hush",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Hush"
+    },
+    {
+      "name": "Kraken Mount",
+      "url": "https://github.com/quer3q/kraken-mount",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Kraken Mount"
+    },
+    {
+      "name": "LEGO Dimensions Virtual Toy Pad",
+      "url": "https://github.com/SpiderNic96/LegoToypad-VirtualToypadPS5-Homebrew",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: LEGO Dimensions Virtual Toy Pad"
+    },
+    {
+      "name": "Lineup",
+      "url": "https://github.com/bps2414/lineup",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Lineup"
+    },
+    {
+      "name": "LZ4 Compression",
+      "url": "https://github.com/theghostonline1/PS5-LZ4-Compression",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "4.00 - 4.51",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: LZ4 Compression"
+    },
+    {
+      "name": "MaxPack",
+      "url": "https://github.com/DeLFuS77/maxpack-ps5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: MaxPack"
+    },
+    {
+      "name": "NASBridge",
+      "url": "https://github.com/J7mbo/nasbridge-ps5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: NASBridge"
+    },
+    {
+      "name": "Othervisor",
+      "url": "https://github.com/bps2414/othervisor",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Othervisor"
+    },
+    {
+      "name": "Parallax Browser",
+      "url": "https://github.com/rikleigh/parallax-browser",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Parallax Browser"
+    },
+    {
+      "name": "PatchDL",
+      "url": "https://github.com/knutwurst/ps5-patchdl",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PatchDL"
+    },
+    {
+      "name": "Prospero Themes",
+      "url": "https://github.com/Darkatek7/ProsperoThemes",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero Themes"
+    },
+    {
+      "name": "Prospero-SK-LSFG",
+      "url": "https://github.com/sherkovpt/Prospero-SK-LSFG",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero-SK-LSFG"
+    },
+    {
+      "name": "ProsperoMenu",
+      "url": "https://github.com/StonedModder/Prospero-Menu",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoMenu"
+    },
+    {
+      "name": "PS Export Bridge",
+      "url": "https://github.com/corgan2222/ps-export-bridge",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS Export Bridge"
+    },
+    {
+      "name": "PS5 Backport GUI",
+      "url": "https://github.com/kerrdec97/PS5-Backport-GUI",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Backport GUI"
+    },
+    {
+      "name": "PS5 Cleanup",
+      "url": "https://github.com/xXBneutzerNameXx/PS5-Cleanup",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Cleanup"
+    },
+    {
+      "name": "PS5 Home Assistant",
+      "url": "https://github.com/Marice/ps5-homeassistant",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Home Assistant"
+    },
+    {
+      "name": "PS5 Home Assistant Bridge",
+      "url": "https://github.com/Phynix88/ps5-hass-payload",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Home Assistant Bridge"
+    },
+    {
+      "name": "PS5 Homebrew Tools",
+      "url": "https://github.com/ShaneBreazeale/ps5-homebrew-tools",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Homebrew Tools"
+    },
+    {
+      "name": "PS5 Medic",
+      "url": "https://github.com/strongt1me/ps5-medic-ui-tool",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Medic"
+    },
+    {
+      "name": "PS5 OLED Protector",
+      "url": "https://github.com/CamdenDk/ps5-oled-protector",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 OLED Protector"
+    },
+    {
+      "name": "PS5 Reborn",
+      "url": "https://github.com/manchildtechnologies-ui/PS5-REBORN",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Reborn"
+    },
+    {
+      "name": "PS5 Switch",
+      "url": "https://github.com/m7md301/ps5switch",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Switch"
+    },
+    {
+      "name": "PS5 Sync Clock",
+      "url": "https://github.com/Zubastic/PS5-Sync-Clock",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Sync Clock"
+    },
+    {
+      "name": "ps5-dev-dumper",
+      "url": "https://github.com/geodox/ps5-dev-dumper",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-dev-dumper"
+    },
+    {
+      "name": "ps5-discord-rpc",
+      "url": "https://github.com/percdotdev/ps5-discord-rpc",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-discord-rpc"
+    },
+    {
+      "name": "ps5-fsr-framegen",
+      "url": "https://github.com/Darkatek7/ps5-fsr-framegen",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-fsr-framegen"
+    },
+    {
+      "name": "ps5-solobridge",
+      "url": "https://github.com/hebiii994/ps5-solobridge",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-solobridge"
+    },
+    {
+      "name": "ps5-usb-vol-max",
+      "url": "https://github.com/Fiqiri-Arifi/ps5-usb-vol-max",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-usb-vol-max"
+    },
+    {
+      "name": "ps5-vrr-unlock",
+      "url": "https://github.com/hadobedo/ps5-freesync-vrr-unlock",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-vrr-unlock"
+    },
+    {
+      "name": "PS5LM",
+      "url": "https://github.com/cobanov/PS5LM",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5LM"
+    },
+    {
+      "name": "PS5Rec",
+      "url": "https://github.com/Edigax/PS5Rec",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5Rec"
+    },
+    {
+      "name": "Restart Dashboard",
+      "url": "https://github.com/gangouskhan/ps5-restart-dashboard",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Restart Dashboard"
+    },
+    {
+      "name": "SoundBridge",
+      "url": "https://github.com/Xnos666/SoundBridge-PS5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SoundBridge"
+    },
+    {
+      "name": "Stream8",
+      "url": "https://github.com/psksuffsmp/ps5-stream8",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Stream8"
+    },
+    {
+      "name": "TabShifter",
+      "url": "https://github.com/xvvulcanvx/PS5-TabShifter",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: TabShifter"
+    },
+    {
+      "name": "Tailscale PS5",
+      "url": "https://github.com/icepuente/tailscale-ps5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Tailscale PS5"
+    },
+    {
+      "name": "Trofy",
+      "url": "https://github.com/eudanh/Trofy",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Trofy"
+    },
+    {
+      "name": "UniMount",
+      "url": "https://github.com/leobbaroni/ps5-unimount",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: UniMount"
+    },
+    {
+      "name": "Virtual Infinity Portal",
+      "url": "https://github.com/SpiderNic96/VirtualInfinityPortal-PS5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Virtual Infinity Portal"
+    },
+    {
+      "name": "WelcomeHubActivator",
+      "url": "https://github.com/ghost1372/WelcomeHubActivator",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: WelcomeHubActivator"
+    },
+    {
+      "name": "Jobee\u2019sLair",
+      "url": "https://github.com/JVK3R/JobeesLair",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Jobee\u2019sLair"
+    },
+    {
+      "name": "PS5 Nano Store",
+      "url": "https://github.com/victorgmbraga/ps5-nano-store",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5 Nano Store"
+    },
+    {
+      "name": "EglantinePS5",
+      "url": "https://github.com/heydemoura/EglantinePS5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: EglantinePS5"
+    },
+    {
+      "name": "KB-RPCS3",
+      "url": "https://github.com/kamb205/KB-RPCS3",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: KB-RPCS3"
+    },
+    {
+      "name": "Porpoise",
+      "url": "https://github.com/elripalda/Porpoise",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Porpoise"
+    },
+    {
+      "name": "ProsperoEden",
+      "url": "https://github.com/Swordpdf/ProsperoEden",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoEden"
+    },
+    {
+      "name": "ProsperoEden Encore",
+      "url": "https://github.com/niakw/ProsperoEden-Encore",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ProsperoEden Encore"
+    },
+    {
+      "name": "PS5-ECAM",
+      "url": "https://github.com/premohq/PlayTendoh",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5-ECAM"
+    },
+    {
+      "name": "PS5X360",
+      "url": "https://github.com/BrinooTk/PS5X360",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PS5X360"
+    },
+    {
+      "name": "PSXS5",
+      "url": "https://github.com/SynoPiia/PSXS5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSXS5"
+    },
+    {
+      "name": "SwanStationPS5",
+      "url": "https://github.com/darkxex/SwanStationPS5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SwanStationPS5"
+    },
+    {
+      "name": "A2 Racer II",
+      "url": "https://github.com/Marice/a2-racer-2-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: A2 Racer II"
+    },
+    {
+      "name": "Conker's Bad Fur Day: Recompiled",
+      "url": "https://github.com/Samclay8/CBFD-Recompiled-PS5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Conker's Bad Fur Day: Recompiled"
+    },
+    {
+      "name": "DevilutionX",
+      "url": "https://github.com/griches/PS5_DevilutionX",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: DevilutionX"
+    },
+    {
+      "name": "DK64 Rekongpiled",
+      "url": "https://github.com/Samclay8/DK64-Rekongpiled-PS5",
+      "category": "Emulators & Ports",
+      "fw_range": "4.00 - 4.51",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: DK64 Rekongpiled"
+    },
+    {
+      "name": "Doom 3 BFG",
+      "url": "https://github.com/griches/PS5_Doom3",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Doom 3 BFG"
+    },
+    {
+      "name": "Echoes of Wisdom PS5 Recomp",
+      "url": "https://github.com/Cloudiny/eow-ps5-recomp",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Echoes of Wisdom PS5 Recomp"
+    },
+    {
+      "name": "Forgotten Warrior Remastered",
+      "url": "https://github.com/youss17x/Forgotten-Warrior-PS5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Forgotten Warrior Remastered"
+    },
+    {
+      "name": "Frequency Remaster",
+      "url": "https://github.com/thesmokesession-bit/frequency-remaster",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Frequency Remaster"
+    },
+    {
+      "name": "Green Hat Boy (OoT)",
+      "url": "https://github.com/Vampinity/GreenHatBoy",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Green Hat Boy (OoT)"
+    },
+    {
+      "name": "Monster Hunter Generations Ultimate",
+      "url": "https://github.com/Fiqiri-Arifi/MHGURecomp-PS5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Monster Hunter Generations Ultimate"
+    },
+    {
+      "name": "NFS Most Wanted (2005)",
+      "url": "https://github.com/lavavex/nfs-blackbox-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: NFS Most Wanted (2005)"
+    },
+    {
+      "name": "OpenMCM2 for PS5",
+      "url": "https://github.com/Stormy-Dev/openmcm2-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: OpenMCM2 for PS5"
+    },
+    {
+      "name": "Rush 2 Recompiled",
+      "url": "https://github.com/Marice/rush2-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Rush 2 Recompiled"
+    },
+    {
+      "name": "Super Mario Sunshine",
+      "url": "https://github.com/griches/PS5_Sunshine",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Super Mario Sunshine"
+    },
+    {
+      "name": "Super Mario World PS5",
+      "url": "https://github.com/thesmokesession-bit/smw-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Super Mario World PS5"
+    },
+    {
+      "name": "SuperTuxKart",
+      "url": "https://github.com/Marice/stk-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: SuperTuxKart"
+    },
+    {
+      "name": "Turtles in Time PS5",
+      "url": "https://github.com/thesmokesession-bit/tmnt4-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Turtles in Time PS5"
+    },
+    {
+      "name": "Wave Race 64 Recompiled",
+      "url": "https://github.com/Marice/wave-race-64-ps5",
+      "category": "Emulators & Ports",
+      "fw_range": "4.00 - 4.51",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Wave Race 64 Recompiled"
+    },
+    {
+      "name": "Wind Waker HD",
+      "url": "https://github.com/griches/PS5_WindWakerHD",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Wind Waker HD"
+    },
+    {
+      "name": "Ghost Play",
+      "url": "https://github.com/theghostonline1/Ghost-Play",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Ghost Play"
+    },
+    {
+      "name": "Jelly5",
+      "url": "https://github.com/02dnot/Jelly5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Jelly5"
+    },
+    {
+      "name": "Nuvio PS5",
+      "url": "https://github.com/theghostonline1/Nuvio-PS5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Nuvio PS5"
+    },
+    {
+      "name": "PlayPod",
+      "url": "https://github.com/manchildtechnologies-ui/PlayPod",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PlayPod"
+    },
+    {
+      "name": "Prospero Hi-Fi",
+      "url": "https://github.com/Anime0t4ku/Prospero-Hi-Fi",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Prospero Hi-Fi"
+    },
+    {
+      "name": "PSBox Cloud Gaming",
+      "url": "https://github.com/RafaelNGP/psbox-cloud-gaming",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSBox Cloud Gaming"
+    },
+    {
+      "name": "PSCapture",
+      "url": "https://github.com/fstat13/PSCapture",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: PSCapture"
+    },
+    {
+      "name": "RE7-PSVR2",
+      "url": "https://github.com/theghostonline1/RE7-PSVR2",
+      "category": "Backup/Storage/Media",
+      "fw_range": "7.00 - 13.60",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: RE7-PSVR2"
+    },
+    {
+      "name": "twitch-ng",
+      "url": "https://github.com/Tenno6/ps5-twitch-ng",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: twitch-ng"
+    },
+    {
+      "name": "XPS5",
+      "url": "https://github.com/ramalhoboss/XPS5",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: XPS5"
+    },
+    {
+      "name": "Linux Flasher",
+      "url": "https://github.com/abrocoma/PS5-Linux-Flasher",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Linux Flasher"
+    },
+    {
+      "name": "Playden",
+      "url": "https://github.com/leolobato/playden-ps5",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: Playden"
+    },
+    {
+      "name": "pLinux5-NG",
+      "url": "https://github.com/pLabs5/pLinux5-NG",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: pLinux5-NG"
+    },
+    {
+      "name": "ps5-linux-tuning",
+      "url": "https://github.com/fs0ciety404/ps5-linux-tuning",
+      "category": "Backup/Storage/Media",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: ps5-linux-tuning"
+    },
+    {
+      "name": "WinBrew 11",
+      "url": "https://github.com/KPKev/WinBrew-11",
+      "category": "Docs/Trackers/Dev",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27",
+      "notes": "Crawled from ps5-scene-wire.vercel.app/firmware (All topics view). Project: WinBrew 11"
     }
   ],
   "needs_verification": []
