@@ -32,13 +32,26 @@
     }
   }
 
+  function bucketFor(fwRange) {
+    const f = (fwRange || "").toLowerCase();
+    if (f.includes("14")) return "current";
+    if (f.includes("7") || f.includes("8") || f.includes("9") || f.includes("10") || f.includes("11") || f.includes("12") || f.includes("13")) return "classic";
+    if (f.includes("4") || f.includes("5") || f.includes("6")) return "legacy";
+    if (f.includes("n/a") || f.includes("multiple") || f.includes("any")) return "any";
+    if (f.includes("loader-dependent")) return "any";
+    return "any";
+  }
+
   function matches(link) {
     const haystack = (
       link.name + " " + link.notes + " " + link.category
     ).toLowerCase();
     const searchOk = state.search === "" || haystack.includes(state.search.toLowerCase());
     const catOk = state.category === "all" || link.category === state.category;
-    const fwOk = state.firmware === "all" || link.fw_range === state.firmware;
+
+    if (state.firmware === "all") return searchOk && catOk;
+    const linkBucket = bucketFor(link.fw_range);
+    const fwOk = linkBucket === state.firmware;
     return searchOk && catOk && fwOk;
   }
 
@@ -128,26 +141,22 @@
 
   function renderFirmwareChips() {
     const group = document.querySelector(".firmware-chips");
-    // Preserve the "All firmware" button
-    const allBtn = group.querySelector('[data-fw="all"]');
-    const fwValues = Array.from(new Set(links.map(function (l) { return l.fw_range; }))).sort();
-    group.innerHTML = "";
-    group.appendChild(allBtn);
-    fwValues.forEach(function (fw) {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "chip";
-      btn.setAttribute("data-fw", fw);
-      btn.textContent = fw === "N/A" ? "N/A" : fw;
-      group.appendChild(btn);
-    });
     group.querySelectorAll(".chip").forEach(function (btn) {
       btn.addEventListener("click", function () {
         group.querySelectorAll(".chip").forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
-        state.firmware = btn.getAttribute("data-fw");
+        state.firmware = btn.getAttribute("data-fw-bucket");
         render();
       });
+    });
+  }
+
+  function updateTabCounts() {
+    document.querySelectorAll(".tab-btn").forEach(function (btn) {
+      const cat = btn.getAttribute("data-category");
+      const count = cat === "all" ? links.length : links.filter(function (l) { return l.category === cat; }).length;
+      const span = btn.querySelector(".count");
+      if (span) span.textContent = count;
     });
   }
 
@@ -166,8 +175,10 @@
       btn.setAttribute("aria-selected", "true");
       state.category = btn.getAttribute("data-category");
       render();
+      updateTabCounts();
     });
   });
 
   loadLinks();
+  updateTabCounts();
 })();
