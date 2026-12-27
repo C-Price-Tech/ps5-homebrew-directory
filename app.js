@@ -130,6 +130,7 @@
         links = Array.isArray(data.links) ? data.links : [];
         renderFirmwareChips();
         render();
+        updateTabCounts();
       })
       .catch(function (err) {
         listEl.innerHTML = "";
@@ -180,5 +181,4 @@
   });
 
   loadLinks();
-  updateTabCounts();
 })();
