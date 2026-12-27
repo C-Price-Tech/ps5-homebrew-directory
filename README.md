@@ -27,22 +27,6 @@ Only open-source repositories and official documentation are listed. No piracy, 
 
 Open an issue or pull request with the GitHub URL of an open-source PS5 homebrew or documentation project. Include the project name, category, and applicable firmware range if known.
 
-## Cloudflare Pages deployment
-
-### Option 1: Git auto-deploy (recommended)
-
-1. Push this folder to a GitHub/GitLab repository.
-2. In Cloudflare Pages, create a new project and connect the repository.
-3. Set the production branch to `main`.
-4. Build settings: leave blank (this is a static site; no build command needed).
-5. Deploy &mdash; Pages serves `index.html` at the root automatically.
-
-### Option 2: Direct upload
-
-1. Zip the folder contents (`index.html`, `styles.css`, `app.js`, `links.json`).
-2. In Cloudflare Pages, go to your project &rarr; Deployments &rarr; Upload assets.
-3. Upload the zip. Cloudflare Pages extracts and serves it immediately.
-
 ## Local development
 
 Open `index.html` directly in a browser, or serve with any static file server:
