@@ -13,13 +13,16 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 
 ## Contents
 
-- [Entrypoints & Loaders (18)](#entrypoints-and-loaders)
-- [Core Toolboxes & Kernel Mods (37)](#core-toolboxes-and-kernel-mods)
+- [Entrypoints & Loaders (18)](#entrypoints-loaders)
+- [Core Toolboxes & Kernel Mods (37)](#core-toolboxes-kernel-mods)
 - [Docs/Trackers/Dev (20)](#docs-trackers-dev)
 - [Backup/Storage/Media (40)](#backup-storage-media)
-- [Emulators & Ports (39)](#emulators-and-ports)
+- [Emulators & Ports (39)](#emulators-ports)
 
-## Entrypoints & Loaders (18)
+<a id="entrypoints-loaders"></a>
+## Entrypoints & Loaders
+
+**18 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -42,7 +45,10 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [ps5-payload-portal](https://github.com/mja00/ps5-payload-portal) | Multiple (see repo) | active | Payload portal for PS5 by mja00. |
 | [MaxHEN](https://github.com/EzioRamesha/MaxHEN) | Multiple (see repo) | active | Unified PS5 and PS4 Homebrew Enabler by EzioRamesha. Release v1.0.303. |
 
-## Core Toolboxes & Kernel Mods (37)
+<a id="core-toolboxes-kernel-mods"></a>
+## Core Toolboxes & Kernel Mods
+
+**37 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -84,7 +90,10 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [ps5-linux-tuning](https://github.com/fs0ciety404/ps5-linux-tuning) | Multiple (see repo) | active | System-level tuning and fixes for PS5 running Linux |
 | [WinBrew 11](https://github.com/KPKev/WinBrew-11) | Multiple (see repo) | active | PS5 homebrew desktop with Windows 11-inspired interface |
 
-## Docs/Trackers/Dev (20)
+<a id="docs-trackers-dev"></a>
+## Docs/Trackers/Dev
+
+**20 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -109,7 +118,10 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [ps5-solobridge](https://github.com/hebiii994/ps5-solobridge) | Multiple (see repo) | active | PS5 game + system audio on Focusrite Scarlett Solo over USB |
 | [PS5LM](https://github.com/cobanov/PS5LM) | Multiple (see repo) | active | llama.cpp on jailbroken PS5: run GGUF models natively |
 
-## Backup/Storage/Media (40)
+<a id="backup-storage-media"></a>
+## Backup/Storage/Media
+
+**40 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -154,7 +166,10 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [twitch-ng](https://github.com/Tenno6/ps5-twitch-ng) | Multiple (see repo) | active | Stream jailbroken PS5 to Twitch and YouTube from console itself |
 | [XPS5](https://github.com/ramalhoboss/XPS5) | Multiple (see repo) | active | X (Twitter) as a native app for jailbroken PS5 |
 
-## Emulators & Ports (39)
+<a id="emulators-ports"></a>
+## Emulators & Ports
+
+**39 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
