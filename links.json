@@ -1526,6 +1526,78 @@
         "desktop",
         "ui-tweaks"
       ]
+    },
+    {
+      "name": "VI-Patch",
+      "notes": "Patches for Grand Theft Auto VI PS5 (PPSA38500). Works with PS Patch System or the VI-Patch Payload. Supports game versions v01.002.001 and v01.002.002.",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "category": "GTA VI Mods",
+      "fw_range": "Multiple (game versions)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-vicefx",
+      "notes": "FSR4 upscaling, frame generation (MOTION/FSR3/LSFG), film LUTs, trainer, ViceTuner and VI-Patch integration for GTA VI on PS5 / PS5 Pro.",
+      "url": "https://github.com/windystrife/ps5-vicefx",
+      "category": "GTA VI Mods",
+      "fw_range": "Multiple (jailbroken PS5/PS5 Pro)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "VIModLoader",
+      "notes": "Runs PC mods (.asi/.dll) for GTA VI on PS5 from a folder. Mod management via console browser. Tested on firmware 14.42 with game version 01.003.001.",
+      "url": "https://github.com/flashierpeak/VIModLoader",
+      "category": "GTA VI Mods",
+      "fw_range": "13.42 - 14.42",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Caminos",
+      "notes": "Open-source GTA VI story trainer for jailbroken PS5: wanted level, god mode, every gun, weapon editor, 1,780 outfits.",
+      "url": "https://gta6modsource.com/mods/caminos",
+      "category": "GTA VI Mods",
+      "fw_range": "Multiple (jailbroken PS5)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Save Garage",
+      "notes": "Free, open-source save editor for GTA VI story mode on PS5 and Xbox. Edit money, ammo, guns, cars, outfits, stats, levels, 100% checklist, and play as other characters (experimental). No jailbreak required.",
+      "url": "https://github.com/NotHGM/save-garage",
+      "category": "GTA VI Mods",
+      "fw_range": "All firmware (no jailbreak)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ViceHex",
+      "notes": "Free, open-source GTA VI story-mode save editor and savegame converter for PS5, Xbox, VIctory and Whiplash. Edit money, weapons, stats, health, story progress; convert PS5 saves to Xbox-compatible formats.",
+      "url": "https://github.com/spk-c/ViceHex",
+      "category": "GTA VI Mods",
+      "fw_range": "All firmware (no jailbreak)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Astra XO",
+      "notes": "GTA VI save editor for PS5. No jailbreak. Edit money, weapons, cars, clothing, unlocks, gold plating, camo, all 62 cheats, with backup and restore.",
+      "url": "https://github.com/jazzbuzz/astraxo-gta6-save-editor",
+      "category": "GTA VI Mods",
+      "fw_range": "All firmware (no jailbreak)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "GTA-VI-Save-Lab",
+      "notes": "Free GTA VI save editor for PS5 story saves, in English and Spanish. Edit money, outfits, 100% checklist parts, cheats, and more.",
+      "url": "https://github.com/htsecurity/GTA-VI-Save-Lab",
+      "category": "GTA VI Mods",
+      "fw_range": "All firmware (no jailbreak)",
+      "status": "active",
+      "verified_date": "2026-12-27"
     }
   ],
   "needs_verification": []
