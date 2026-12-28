@@ -7,22 +7,23 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 - `index.html` — single-page frontend with search, category tabs, and firmware filter chips
 - `styles.css` — dark-mode styles (zero dependencies)
 - `app.js` — client-side search, category tabs with live counts, firmware chips, copy-to-clipboard
-- `links.json` — curated link data (154 entries across 5 categories)
+- `links.json` — curated link data (170 entries across 6 categories)
 - `README.md` — this file
 - `CHANGELOG.md` — release history
 
 ## Contents
 
-- [Entrypoints & Loaders (18)](#entrypoints-loaders)
-- [Core Toolboxes & Kernel Mods (37)](#core-toolboxes-kernel-mods)
+- [Entrypoints & Loaders (21)](#entrypoints-and-loaders)
+- [Core Toolboxes & Kernel Mods (42)](#core-toolboxes-and-kernel-mods)
 - [Docs/Trackers/Dev (20)](#docs-trackers-dev)
 - [Backup/Storage/Media (40)](#backup-storage-media)
-- [Emulators & Ports (39)](#emulators-ports)
+- [Emulators & Ports (39)](#emulators-and-ports)
+- [GTA VI Mods (8)](#gta-vi-mods)
 
-<a id="entrypoints-loaders"></a>
+<a id="entrypoints-and-loaders"></a>
 ## Entrypoints & Loaders
 
-**18 entries**
+**21 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -44,11 +45,14 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [remote_lua_loader](https://github.com/shahrilnet/remote_lua_loader) | Multiple (see repo) | active | Remote Lua Loader for PS5 by shahrilnet. |
 | [ps5-payload-portal](https://github.com/mja00/ps5-payload-portal) | Multiple (see repo) | active | Payload portal for PS5 by mja00. |
 | [MaxHEN](https://github.com/EzioRamesha/MaxHEN) | Multiple (see repo) | active | Unified PS5 and PS4 Homebrew Enabler by EzioRamesha. Release v1.0.303. |
+| [ElNino](https://github.com/BreadJS/elnino) | 14.00 - 14.42 | active | PS5 WebKit jailbreak chain for firmware 14.00-14.42 by BreadJS, Ascend & GK1899. Opens in the PS5 browser and runs automatically. Covers 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. |
+| [ElNino Autoloader (eymenhuda)](https://github.com/eymenhuda/elnino-autoloader) | 14.00 - 14.42 | active | Offline ElNino WebKit autoloader installer for PS5 14.00-14.42. Embeds the ElNino page in the installer ELF, cached via AppCache, installed on the homescreen as an app. No PC, DNS or web server required. |
+| [ps5-payloads-mirror](https://github.com/itsPLK/ps5-payloads-mirror) | Multiple (see repo) | active | Mirror of PS5 payloads by itsPLK. Repository listing available payload ELF files for jailbroken PS5. |
 
-<a id="core-toolboxes-kernel-mods"></a>
+<a id="core-toolboxes-and-kernel-mods"></a>
 ## Core Toolboxes & Kernel Mods
 
-**37 entries**
+**42 entries**
 
 | Name | Firmware | Status | Notes |
 |---|---|---|---|
@@ -89,6 +93,11 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [pLinux5-NG](https://github.com/pLabs5/pLinux5-NG) | Multiple (see repo) | active | PS5 Linux for high FW's |
 | [ps5-linux-tuning](https://github.com/fs0ciety404/ps5-linux-tuning) | Multiple (see repo) | active | System-level tuning and fixes for PS5 running Linux |
 | [WinBrew 11](https://github.com/KPKev/WinBrew-11) | Multiple (see repo) | active | PS5 homebrew desktop with Windows 11-inspired interface |
+| [kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | 1.00 - 14.42 | active | Next-generation PS5 kstuff payload by EchoStretch, built on sleirsgoevy's original kstuff. Supports PS5 firmware 1.00 through 14.42. |
+| [PlayStation 5 Jailbreak](https://github.com/PlayStation-5-Jailbreak/) | 7.00 - 13.60 | active | Ecosystem resource collection for PS5 homebrew and jailbreak. Covers Relapse exploit chain, etaHEN homebrew environment, Kstuff, payload loaders, plugins, system utilities, debugging tools, and Linux research. |
+| [Brewology PS5 Payloads](https://store.brewology.com/ps5/payloads/) | Multiple (see repo) | active | PS5 payload repository hosted by Brewology. Download ELF payloads for jailbroken PS5 consoles. |
+| [PS5 Payload Store](https://ibrahim2100.github.io/exploit/store.html) | Multiple (see repo) | active | Open-source (GPLv3) homebrew app store for PS4/PS5 by LightningMods. Browse and install homebrew apps and updates on the console. Updates itself automatically. |
+| [Console Homebrew Hub (PS5)](https://bsk193.github.io/console-homebrew-hub/ps5/payloads/) | Multiple (see repo) | active | All-in-one PS5 homebrew environment with KStuff, FTP, ps5debug-NG, plugin manager, and Itemzflow integration. |
 
 <a id="docs-trackers-dev"></a>
 ## Docs/Trackers/Dev
@@ -166,7 +175,7 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [twitch-ng](https://github.com/Tenno6/ps5-twitch-ng) | Multiple (see repo) | active | Stream jailbroken PS5 to Twitch and YouTube from console itself |
 | [XPS5](https://github.com/ramalhoboss/XPS5) | Multiple (see repo) | active | X (Twitter) as a native app for jailbroken PS5 |
 
-<a id="emulators-ports"></a>
+<a id="emulators-and-ports"></a>
 ## Emulators & Ports
 
 **39 entries**
@@ -213,8 +222,21 @@ Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulato
 | [RE7-PSVR2](https://github.com/theghostonline1/RE7-PSVR2) | 7.00 - 13.60 | active | Play RESIDENT EVIL 7 biohazard in PS VR2 on jailbroken PS5 |
 | [Playden](https://github.com/leolobato/playden-ps5) | Multiple (see repo) | active | Play Steam library Windows games on jailbroken PS5 |
 
+<a id="gta-vi-mods"></a>
+## GTA VI Mods
 
-Only open-source repositories and official documentation are listed. No piracy, warez, BIOS dumps, or console keys. Each entry records a `verified_date`; entries that cannot be verified are omitted.
+**8 entries**
+
+| Name | Firmware | Status | Notes |
+|---|---|---|---|
+| [VI-Patch](https://github.com/ZiZc3/VI-Patch) | Multiple (game versions) | active | Patches for Grand Theft Auto VI PS5 (PPSA38500). Works with PS Patch System or the VI-Patch Payload. Supports game versions v01.002.001 and v01.002.002. |
+| [ps5-vicefx](https://github.com/windystrife/ps5-vicefx) | Multiple (jailbroken PS5/PS5 Pro) | active | FSR4 upscaling, frame generation (MOTION/FSR3/LSFG), film LUTs, trainer, ViceTuner and VI-Patch integration for GTA VI on PS5 / PS5 Pro. |
+| [VIModLoader](https://github.com/flashierpeak/VIModLoader) | 13.42 - 14.42 | active | Runs PC mods (.asi/.dll) for GTA VI on PS5 from a folder. Mod management via console browser. Tested on firmware 14.42 with game version 01.003.001. |
+| [Caminos](https://gta6modsource.com/mods/caminos) | Multiple (jailbroken PS5) | active | Open-source GTA VI story trainer for jailbroken PS5: wanted level, god mode, every gun, weapon editor, 1,780 outfits. |
+| [Save Garage](https://github.com/NotHGM/save-garage) | All firmware (no jailbreak) | active | Free, open-source save editor for GTA VI story mode on PS5 and Xbox. Edit money, ammo, guns, cars, outfits, stats, levels, 100% checklist, and play as other characters (experimental). No jailbreak required. |
+| [ViceHex](https://github.com/spk-c/ViceHex) | All firmware (no jailbreak) | active | Free, open-source GTA VI story-mode save editor and savegame converter for PS5, Xbox, VIctory and Whiplash. Edit money, weapons, stats, health, story progress; convert PS5 saves to Xbox-compatible formats. |
+| [Astra XO](https://github.com/jazzbuzz/astraxo-gta6-save-editor) | All firmware (no jailbreak) | active | GTA VI save editor for PS5. No jailbreak. Edit money, weapons, cars, clothing, unlocks, gold plating, camo, all 62 cheats, with backup and restore. |
+| [GTA-VI-Save-Lab](https://github.com/htsecurity/GTA-VI-Save-Lab) | All firmware (no jailbreak) | active | Free GTA VI save editor for PS5 story saves, in English and Spanish. Edit money, outfits, 100% checklist parts, cheats, and more. |
 
 ## Contributing
 
@@ -224,9 +246,9 @@ Open an issue or pull request with the GitHub URL of an open-source PS5 homebrew
 
 Open `index.html` directly in a browser, or serve with any static file server:
 
-\`\`\`
+```
 python3 -m http.server 8000
-\`\`\`
+```
 
 Then visit http://localhost:8000
 
