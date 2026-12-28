@@ -26,12 +26,12 @@
 <section class="filters">
 <div class="search-box">
 <label for="search">Search</label>
-<input type="search" id="search" placeholder="Search name, notes, category&hellip;" aria-controls="results" aria-label="Search links">
+<input type="search" id="search" placeholder="Search name, notes, tags, category&hellip;" aria-controls="results" aria-label="Search links">
 </div>
 
 <div class="filter-row" style="display:flex; gap:12px; flex-wrap:wrap; align-items:flex-start;">
 <div class="category-tabs" role="tablist" aria-label="Filter by category">
-<button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">All <span class="count">155</span></button>
+<button type="button" class="tab-btn active" data-category="all" role="tab" aria-selected="true">All <span class="count">154</span></button>
 <button type="button" class="tab-btn" data-category="Entrypoints &amp; Loaders" role="tab" aria-selected="false">Jailbreaks &amp; Loaders <span class="count">19</span></button>
 <button type="button" class="tab-btn" data-category="Core Toolboxes &amp; Kernel Mods" role="tab" aria-selected="false">K-Stuff &amp; Kernel <span class="count">13</span></button>
 <button type="button" class="tab-btn" data-category="Emulators &amp; Ports" role="tab" aria-selected="false">Emulators &amp; Ports <span class="count">29</span></button>
@@ -40,11 +40,15 @@
 </div>
 
 <div class="firmware-chips" role="group" aria-label="Filter by firmware range">
-<button type="button" class="chip active" data-fw-bucket="all">All firmware <span class="count">155</span></button>
+<button type="button" class="chip active" data-fw-bucket="all">All firmware <span class="count">154</span></button>
 <button type="button" class="chip" data-fw-bucket="legacy">4.xx &ndash; 7.xx <span class="count">0</span></button>
 <button type="button" class="chip" data-fw-bucket="classic">7.00 &ndash; 13.60 <span class="count">0</span></button>
 <button type="button" class="chip" data-fw-bucket="current">14.xx <span class="count">0</span></button>
 <button type="button" class="chip" data-fw-bucket="any">Any / Multiple <span class="count">0</span></button>
+</div>
+
+<div class="tag-chips" role="group" aria-label="Filter by tag">
+  <button type="button" class="chip active" data-tag="all">All tags <span class="count">154</span></button>
 </div>
 
 <button type="button" class="clear-btn" id="clear-filters" aria-label="Clear all filters">Clear filters</button>

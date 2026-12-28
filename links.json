@@ -469,7 +469,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media"
+      ]
     },
     {
       "name": "Prospero",
@@ -559,7 +562,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ui-tweaks"
+      ]
     },
     {
       "name": "AstroBotVR2",
@@ -568,7 +574,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "vr",
+        "port"
+      ]
     },
     {
       "name": "BrowserPS5",
@@ -577,7 +587,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "browser"
+      ]
     },
     {
       "name": "claudepsftpconnect",
@@ -649,7 +662,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ui-tweaks"
+      ]
     },
     {
       "name": "LZ4 Compression",
@@ -685,7 +701,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "vr",
+        "quest"
+      ]
     },
     {
       "name": "Parallax Browser",
@@ -694,7 +714,11 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "browser",
+        "vr"
+      ]
     },
     {
       "name": "PatchDL",
@@ -712,7 +736,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ui-tweaks"
+      ]
     },
     {
       "name": "Prospero-SK-LSFG",
@@ -739,7 +766,10 @@
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "home-assistant"
+      ]
     },
     {
       "name": "PS5 Backport GUI",
@@ -766,7 +796,10 @@
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "home-assistant"
+      ]
     },
     {
       "name": "PS5 Home Assistant Bridge",
@@ -775,7 +808,10 @@
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "home-assistant"
+      ]
     },
     {
       "name": "PS5 Homebrew Tools",
@@ -802,7 +838,11 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "display",
+        "tweaks"
+      ]
     },
     {
       "name": "PS5 Reborn",
@@ -847,7 +887,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "discord"
+      ]
     },
     {
       "name": "ps5-fsr-framegen",
@@ -865,7 +908,10 @@
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "audio"
+      ]
     },
     {
       "name": "ps5-usb-vol-max",
@@ -874,7 +920,11 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "audio",
+        "tweaks"
+      ]
     },
     {
       "name": "ps5-vrr-unlock",
@@ -883,7 +933,11 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "display",
+        "tweaks"
+      ]
     },
     {
       "name": "PS5LM",
@@ -892,7 +946,11 @@
       "category": "Docs/Trackers/Dev",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ai",
+        "llm"
+      ]
     },
     {
       "name": "PS5Rec",
@@ -919,7 +977,11 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "audio",
+        "stream"
+      ]
     },
     {
       "name": "Stream8",
@@ -928,7 +990,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "stream"
+      ]
     },
     {
       "name": "TabShifter",
@@ -937,7 +1002,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ui-tweaks"
+      ]
     },
     {
       "name": "Tailscale PS5",
@@ -946,7 +1014,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "network"
+      ]
     },
     {
       "name": "Trofy",
@@ -982,7 +1053,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "ui-tweaks"
+      ]
     },
     {
       "name": "Jobee'sLair",
@@ -1009,7 +1083,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "emulator",
+        "switch-2"
+      ]
     },
     {
       "name": "KB-RPCS3",
@@ -1036,7 +1114,10 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "emulator"
+      ]
     },
     {
       "name": "ProsperoEden Encore",
@@ -1045,7 +1126,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "emulator",
+        "switch"
+      ]
     },
     {
       "name": "PS5-ECAM",
@@ -1054,7 +1139,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "emulator",
+        "all-in-one"
+      ]
     },
     {
       "name": "PS5X360",
@@ -1063,7 +1152,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "emulator",
+        "xbox-360"
+      ]
     },
     {
       "name": "PSXS5",
@@ -1261,7 +1354,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media"
+      ]
     },
     {
       "name": "Jelly5",
@@ -1270,7 +1366,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media"
+      ]
     },
     {
       "name": "Nuvio PS5",
@@ -1279,7 +1378,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media"
+      ]
     },
     {
       "name": "PlayPod",
@@ -1288,7 +1390,11 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media",
+        "audio"
+      ]
     },
     {
       "name": "Prospero Hi-Fi",
@@ -1297,7 +1403,11 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "media",
+        "audio"
+      ]
     },
     {
       "name": "PSBox Cloud Gaming",
@@ -1315,7 +1425,11 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "stream",
+        "capture"
+      ]
     },
     {
       "name": "RE7-PSVR2",
@@ -1324,7 +1438,11 @@
       "category": "Emulators & Ports",
       "fw_range": "7.00 - 13.60",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "vr",
+        "port"
+      ]
     },
     {
       "name": "twitch-ng",
@@ -1333,7 +1451,10 @@
       "category": "Backup/Storage/Media",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "stream"
+      ]
     },
     {
       "name": "XPS5",
@@ -1351,7 +1472,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "linux"
+      ]
     },
     {
       "name": "Playden",
@@ -1360,7 +1484,11 @@
       "category": "Emulators & Ports",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "steam",
+        "port"
+      ]
     },
     {
       "name": "pLinux5-NG",
@@ -1369,7 +1497,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "linux"
+      ]
     },
     {
       "name": "ps5-linux-tuning",
@@ -1378,7 +1509,10 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "linux"
+      ]
     },
     {
       "name": "WinBrew 11",
@@ -1387,7 +1521,11 @@
       "category": "Core Toolboxes & Kernel Mods",
       "fw_range": "Multiple (see repo)",
       "status": "active",
-      "verified_date": "2026-12-27"
+      "verified_date": "2026-12-27",
+      "tags": [
+        "desktop",
+        "ui-tweaks"
+      ]
     }
   ],
   "needs_verification": []

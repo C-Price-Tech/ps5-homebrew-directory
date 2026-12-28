@@ -16,7 +16,8 @@
   let state = {
     search: "",
     category: "all",
-    firmware: "all"
+    firmware: "all",
+    tags: "all"
   };
 
   function escapeHtml(text) {
@@ -47,15 +48,16 @@
 
   function matches(link) {
     const haystack = (
-      link.name + " " + link.notes + " " + link.category
+      link.name + " " + link.notes + " " + link.category + " " + (link.tags || []).join(" ")
     ).toLowerCase();
     const searchOk = state.search === "" || haystack.includes(state.search.toLowerCase());
     const catOk = state.category === "all" || link.category === state.category;
+    const tagOk = state.tags === "all" || (link.tags || []).includes(state.tags);
 
-    if (state.firmware === "all") return searchOk && catOk;
+    if (state.firmware === "all") return searchOk && catOk && tagOk;
     const linkBucket = bucketFor(link.fw_range);
     const fwOk = linkBucket === state.firmware;
-    return searchOk && catOk && fwOk;
+    return searchOk && catOk && tagOk && fwOk;
   }
 
   function announce(text) {
@@ -72,7 +74,7 @@
     summaryCountEl.textContent = count;
     summaryTotalEl.textContent = total;
 
-    if (state.search || state.category !== "all" || state.firmware !== "all") {
+    if (state.search || state.category !== "all" || state.firmware !== "all" || state.tags !== "all") {
       announce(count + " results found");
     } else {
       announce(count + " total links");
@@ -108,6 +110,7 @@
         '<span class="badge ' + statusClass + '">' + statusLabel + '</span>' +
         '<span class="fw-range">' + fw + '</span>' +
         '<span class="cat">' + category + '</span>' +
+        (link.tags && link.tags.length ? '<span class="tags">' + link.tags.map(function (t) { return '<span class="tag" aria-label="Filter by tag ' + escapeHtml(t) + '">' + escapeHtml(t) + '</span>'; }).join("") + '</span>' : '') +
         '<span class="verified">Verified ' + verified + '</span>' +
         '</div>' +
         '<p class="link-notes" style="margin-top:6px;font-size:0.9rem;color:var(--text-dim);">' + notes + '</p>' +
@@ -149,6 +152,7 @@
       .then(function (data) {
         links = Array.isArray(data.links) ? data.links : [];
         renderFirmwareChips();
+        renderTagChips();
         render();
         updateTabCounts();
       })
@@ -183,6 +187,53 @@
     });
   }
 
+  function renderTagChips() {
+    const group = document.querySelector(".tag-chips");
+    // Collect unique tags across all links
+    const tagSet = new Set();
+    links.forEach(function (l) {
+      (l.tags || []).forEach(function (t) { tagSet.add(t); });
+    });
+
+    // Keep the "All tags" button, remove the rest
+    group.querySelectorAll('.chip:not([data-tag="all"])').forEach(function (b) { b.remove(); });
+
+    const allBtn = group.querySelector('.chip[data-tag="all"]');
+    const allCountSpan = allBtn.querySelector(".count");
+    if (allCountSpan) allCountSpan.textContent = links.length;
+
+    tagSet.forEach(function (tag) {
+      const count = links.filter(function (l) { return (l.tags || []).includes(tag); }).length;
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "chip";
+      btn.setAttribute("data-tag", tag);
+      btn.innerHTML = escapeHtml(tag) + ' <span class="count">' + count + "</span>";
+      group.insertBefore(btn, allBtn.nextSibling);
+
+      btn.addEventListener("click", function () {
+        group.querySelectorAll(".chip").forEach(function (b) { b.classList.remove("active"); });
+        btn.classList.add("active");
+        state.tags = tag;
+        render();
+        updateTagCounts();
+      });
+    });
+  }
+
+  function updateTagCounts() {
+    const allBtn = document.querySelector('.chip[data-tag="all"]');
+    const allCountSpan = allBtn && allBtn.querySelector(".count");
+    if (allCountSpan) allCountSpan.textContent = links.length;
+
+    document.querySelectorAll('.tag-chips .chip:not([data-tag="all"])').forEach(function (btn) {
+      const tag = btn.getAttribute("data-tag");
+      const count = links.filter(function (l) { return (l.tags || []).includes(tag); }).length;
+      const span = btn.querySelector(".count");
+      if (span) span.textContent = count;
+    });
+  }
+
   function updateTabCounts() {
     document.querySelectorAll(".tab-btn").forEach(function (btn) {
       const cat = btn.getAttribute("data-category");
@@ -196,6 +247,7 @@
     state.search = "";
     state.category = "all";
     state.firmware = "all";
+    state.tags = "all";
     searchInput.value = "";
 
     document.querySelectorAll(".tab-btn").forEach(function (b) {
@@ -210,8 +262,17 @@
     });
     document.querySelector('.chip[data-fw-bucket="all"]').classList.add("active");
 
+    // Reset tag chips: deactivate all tag buttons, keep "All tags" active
+    var tagGroup = document.querySelector(".tag-chips");
+    if (tagGroup) {
+      tagGroup.querySelectorAll(".chip").forEach(function (b) { b.classList.remove("active"); });
+      var allTagBtn = tagGroup.querySelector('.chip[data-tag="all"]');
+      if (allTagBtn) allTagBtn.classList.add("active");
+    }
+
     render();
     updateTabCounts();
+    updateTagCounts();
     announce("Filters cleared");
   }
 
