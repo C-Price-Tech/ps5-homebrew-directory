@@ -1,6 +1,6 @@
 # PS5 Homebrew & Mods Directory
 
-Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulators, ports, and documentation links.
+Minimalist dark-mode static directory of open-source PS5 homebrew, mods, emulators, ports, and documentation links. https://ps5-homebrew-directory.c-price-tech.workers.dev/
 
 ## What's inside
 
