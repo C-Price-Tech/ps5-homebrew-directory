@@ -185,8 +185,10 @@
 
       li.innerHTML =
         '<time class="feed-date" datetime="' + date + '">' + date + '</time>' +
+        '<div class="feed-header">' +
         '<a class="feed-project" href="' + projectUrl + '" target="_blank" rel="noopener noreferrer" aria-label="' + projectName + ' (opens in new window)">' + projectName + '</a>' +
         (version ? '<span class="feed-version">' + version + '</span>' : '') +
+        '</div>' +
         '<p class="feed-notes">' + notes + '</p>';
 
       feedEl.appendChild(li);
