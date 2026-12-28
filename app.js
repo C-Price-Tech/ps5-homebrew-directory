@@ -1,5 +1,4 @@
 /* PS5 Homebrew & Mods Directory &mdash; app.js */
-
 (function () {
   "use strict";
 
@@ -8,6 +7,10 @@
   const emptyEl = document.getElementById("empty-state");
   const searchInput = document.getElementById("search");
   const tabBtns = document.querySelectorAll(".tab-btn");
+  const announceEl = document.getElementById("results-announce");
+  const summaryCountEl = document.getElementById("summary-count");
+  const summaryTotalEl = document.getElementById("summary-total");
+  const clearBtn = document.getElementById("clear-filters");
 
   let links = [];
   let state = {
@@ -55,9 +58,25 @@
     return searchOk && catOk && fwOk;
   }
 
+  function announce(text) {
+    announceEl.textContent = text;
+  }
+
   function render() {
     const filtered = links.filter(matches);
     listEl.innerHTML = "";
+
+    const total = links.length;
+    const count = filtered.length;
+
+    summaryCountEl.textContent = count;
+    summaryTotalEl.textContent = total;
+
+    if (state.search || state.category !== "all" || state.firmware !== "all") {
+      announce(count + " results found");
+    } else {
+      announce(count + " total links");
+    }
 
     if (filtered.length === 0) {
       emptyEl.hidden = false;
@@ -80,10 +99,11 @@
       const statusLabel = (link.status || "active").charAt(0).toUpperCase() + (link.status || "active").slice(1);
       const notes = escapeHtml(link.notes);
       const verified = escapeHtml(link.verified_date || "");
+      const externalAria = ' (opens in new window)';
 
       item.innerHTML =
         '<div class="link-head">' +
-        '<a class="link-name" href="' + url + '" target="_blank" rel="noopener noreferrer">' + name + '</a>' +
+        '<a class="link-name" href="' + url + '" target="_blank" rel="noopener noreferrer" aria-label="' + name + externalAria + '">' + name + '</a>' +
         '<div class="link-meta">' +
         '<span class="badge ' + statusClass + '">' + statusLabel + '</span>' +
         '<span class="fw-range">' + fw + '</span>' +
@@ -92,7 +112,7 @@
         '</div>' +
         '<p class="link-notes" style="margin-top:6px;font-size:0.9rem;color:var(--text-dim);">' + notes + '</p>' +
         '</div>' +
-        '<a class="link-url" href="' + url + '" target="_blank" rel="noopener noreferrer">' + url.replace(/^https?:\/\//, "") + '</a>' +
+        '<a class="link-url" href="' + url + '" target="_blank" rel="noopener noreferrer" aria-label="' + name + externalAria + '">' + url.replace(/^https?:\/\//, "") + ' <span class="external-icon" aria-hidden="true">&rarr;</span></a>' +
         '<div class="link-actions">' +
         '<button type="button" class="icon-btn copy-btn" title="Copy URL" aria-label="Copy ' + name + ' URL to clipboard">' +
         '<span class="copy-text">&copy;</span>' +
@@ -143,11 +163,22 @@
   function renderFirmwareChips() {
     const group = document.querySelector(".firmware-chips");
     group.querySelectorAll(".chip").forEach(function (btn) {
+      const bucket = btn.getAttribute("data-fw-bucket");
+      let count;
+      if (bucket === "all") {
+        count = links.length;
+      } else {
+        count = links.filter(function (l) { return bucketFor(l.fw_range) === bucket; }).length;
+      }
+      const span = btn.querySelector(".count");
+      if (span) span.textContent = count;
+
       btn.addEventListener("click", function () {
         group.querySelectorAll(".chip").forEach(function (b) { b.classList.remove("active"); });
         btn.classList.add("active");
-        state.firmware = btn.getAttribute("data-fw-bucket");
+        state.firmware = bucket;
         render();
+        updateTabCounts();
       });
     });
   }
@@ -161,9 +192,33 @@
     });
   }
 
+  function clearFilters() {
+    state.search = "";
+    state.category = "all";
+    state.firmware = "all";
+    searchInput.value = "";
+
+    document.querySelectorAll(".tab-btn").forEach(function (b) {
+      b.classList.remove("active");
+      b.setAttribute("aria-selected", "false");
+    });
+    document.querySelector('.tab-btn[data-category="all"]').classList.add("active");
+    document.querySelector('.tab-btn[data-category="all"]').setAttribute("aria-selected", "true");
+
+    document.querySelectorAll(".chip").forEach(function (b) {
+      b.classList.remove("active");
+    });
+    document.querySelector('.chip[data-fw-bucket="all"]').classList.add("active");
+
+    render();
+    updateTabCounts();
+    announce("Filters cleared");
+  }
+
   searchInput.addEventListener("input", function (e) {
     state.search = e.target.value;
     render();
+    updateTabCounts();
   });
 
   tabBtns.forEach(function (btn) {
@@ -179,6 +234,8 @@
       updateTabCounts();
     });
   });
+
+  clearBtn.addEventListener("click", clearFilters);
 
   loadLinks();
 })();

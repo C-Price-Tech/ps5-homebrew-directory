@@ -7,6 +7,8 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip-link" href="#results">Skip to results</a>
+
 <header class="site-header">
 <div class="container header-inner">
 <h1 class="site-title">PS5 Homebrew &amp; Mods</h1>
@@ -24,7 +26,7 @@
 <section class="filters">
 <div class="search-box">
 <label for="search">Search</label>
-<input type="search" id="search" placeholder="Search name, notes, category&hellip;" autocomplete="off">
+<input type="search" id="search" placeholder="Search name, notes, category&hellip;" aria-controls="results" aria-label="Search links">
 </div>
 
 <div class="category-tabs" role="tablist" aria-label="Filter by category">
@@ -37,25 +39,32 @@
 </div>
 
 <div class="firmware-chips" role="group" aria-label="Filter by firmware range">
-<button type="button" class="chip active" data-fw="all">All firmware</button>
-<button type="button" class="chip" data-fw-bucket="legacy">4.xx – 7.xx</button>
-<button type="button" class="chip" data-fw-bucket="classic">7.00 – 13.60</button>
-<button type="button" class="chip" data-fw-bucket="current">14.xx</button>
-<button type="button" class="chip" data-fw-bucket="any">Any / Multiple</button>
+<button type="button" class="chip active" data-fw-bucket="all">All firmware <span class="count">155</span></button>
+<button type="button" class="chip" data-fw-bucket="legacy">4.xx &ndash; 7.xx <span class="count">0</span></button>
+<button type="button" class="chip" data-fw-bucket="classic">7.00 &ndash; 13.60 <span class="count">0</span></button>
+<button type="button" class="chip" data-fw-bucket="current">14.xx <span class="count">0</span></button>
+<button type="button" class="chip" data-fw-bucket="any">Any / Multiple <span class="count">0</span></button>
 </div>
+
+<button type="button" class="clear-btn" id="clear-filters" aria-label="Clear all filters">Clear filters</button>
 </section>
+
+<h2 id="results-heading">Results</h2>
+<div id="results-announce" aria-live="polite" aria-atomic="true" class="sr-only"></div>
+<p id="results-summary">Showing <span id="summary-count">155</span> of <span id="summary-total">155</span> links</p>
 
 <section class="results" id="results">
 <p id="empty-state" class="empty" hidden>No links match your filters.</p>
 <ul class="link-list" role="list"></ul>
 </section>
 
+</main>
+
 <footer class="site-footer">
 <div class="container">
 <p>Directory of open-source PS5 homebrew and documentation links only. Not affiliated with Sony Interactive Entertainment.</p>
 </div>
 </footer>
-</main>
 
 <script src="app.js"></script>
 </body>

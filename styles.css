@@ -39,6 +39,34 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -1000px;
+  left: 0;
+  background: var(--accent);
+  color: #fff;
+  padding: 8px 16px;
+  z-index: 1000;
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+
+.skip-link:focus {
+  top: 16px;
+  left: 16px;
+}
+
 .container {
   max-width: 900px;
   margin: 0 auto;
@@ -85,13 +113,31 @@ body {
 /* Filters */
 .filters {
   display: grid;
-  grid-template-columns: 1fr auto auto;
+  grid-template-columns: 1fr auto auto auto;
   gap: 12px;
   margin: 24px 0;
   align-items: start;
 }
 
 .search-box { grid-column: 1 / -1; }
+
+.clear-btn {
+  grid-column: 4;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.clear-btn:hover { color: var(--text); border-color: var(--text-dim); }
+.clear-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
 
 .search-box label {
   display: block;
@@ -149,6 +195,11 @@ body {
   border-color: var(--chip-active-bg);
 }
 
+.tab-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
 .firmware-chips {
   display: flex;
   flex-wrap: wrap;
@@ -176,8 +227,19 @@ body {
   border-color: var(--chip-active-bg);
 }
 
+.chip:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
 /* Results */
 .results { margin-top: 8px; }
+
+#results-summary {
+  margin: 8px 0 16px 0;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
 
 .empty {
   color: var(--text-dim);
@@ -199,6 +261,8 @@ body {
   align-items: start;
 }
 
+.link-item:focus-within { border-color: var(--accent); }
+
 .link-item:hover { border-color: var(--accent); }
 
 .link-head {
@@ -218,15 +282,16 @@ body {
   color: var(--accent);
   word-break: break-all;
   text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
 }
 
 .link-url:hover { text-decoration: underline; }
 
-.link-url::after {
-  content: " \2192";
-  font-size: 0.7rem;
+.external-icon {
+  font-size: 0.65rem;
   opacity: 0.6;
-  margin-left: 4px;
 }
 
 .link-meta {
