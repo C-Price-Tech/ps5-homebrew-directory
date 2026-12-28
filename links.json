@@ -1598,6 +1598,78 @@
       "fw_range": "All firmware (no jailbreak)",
       "status": "active",
       "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ElNino",
+      "notes": "PS5 WebKit jailbreak chain for firmware 14.00-14.42 by BreadJS, Ascend & GK1899. Opens in the PS5 browser and runs automatically. Covers 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42.",
+      "url": "https://github.com/BreadJS/elnino",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "14.00 - 14.42",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ElNino Autoloader (eymenhuda)",
+      "notes": "Offline ElNino WebKit autoloader installer for PS5 14.00-14.42. Embeds the ElNino page in the installer ELF, cached via AppCache, installed on the homescreen as an app. No PC, DNS or web server required.",
+      "url": "https://github.com/eymenhuda/elnino-autoloader",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "14.00 - 14.42",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "ps5-payloads-mirror",
+      "notes": "Mirror of PS5 payloads by itsPLK. Repository listing available payload ELF files for jailbroken PS5.",
+      "url": "https://github.com/itsPLK/ps5-payloads-mirror",
+      "category": "Entrypoints & Loaders",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "kstuff-ng",
+      "notes": "Next-generation PS5 kstuff payload by EchoStretch, built on sleirsgoevy's original kstuff. Supports PS5 firmware 1.00 through 14.42.",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "1.00 - 14.42",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PlayStation 5 Jailbreak",
+      "notes": "Ecosystem resource collection for PS5 homebrew and jailbreak. Covers Relapse exploit chain, etaHEN homebrew environment, Kstuff, payload loaders, plugins, system utilities, debugging tools, and Linux research.",
+      "url": "https://github.com/PlayStation-5-Jailbreak/",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "7.00 - 13.60",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Brewology PS5 Payloads",
+      "notes": "PS5 payload repository hosted by Brewology. Download ELF payloads for jailbroken PS5 consoles.",
+      "url": "https://store.brewology.com/ps5/payloads/",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "PS5 Payload Store",
+      "notes": "Open-source (GPLv3) homebrew app store for PS4/PS5 by LightningMods. Browse and install homebrew apps and updates on the console. Updates itself automatically.",
+      "url": "https://ibrahim2100.github.io/exploit/store.html",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27"
+    },
+    {
+      "name": "Console Homebrew Hub (PS5)",
+      "notes": "All-in-one PS5 homebrew environment with KStuff, FTP, ps5debug-NG, plugin manager, and Itemzflow integration.",
+      "url": "https://bsk193.github.io/console-homebrew-hub/ps5/payloads/",
+      "category": "Core Toolboxes & Kernel Mods",
+      "fw_range": "Multiple (see repo)",
+      "status": "active",
+      "verified_date": "2026-12-27"
     }
   ],
   "needs_verification": []
