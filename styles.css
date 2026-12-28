@@ -112,17 +112,15 @@ body {
 
 /* Filters */
 .filters {
-  display: grid;
-  grid-template-columns: 1fr auto auto auto;
+  display: flex;
+  flex-direction: column;
   gap: 12px;
   margin: 24px 0;
-  align-items: start;
 }
 
-.search-box { grid-column: 1 / -1; }
+.search-box { width: 100%; }
 
 .clear-btn {
-  grid-column: 4;
   background: var(--surface-2);
   border: 1px solid var(--border);
   color: var(--text-dim);
@@ -137,6 +135,13 @@ body {
 .clear-btn:focus-visible {
   outline: none;
   box-shadow: var(--focus-ring);
+}
+
+.filter-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: flex-start;
 }
 
 .search-box label {
