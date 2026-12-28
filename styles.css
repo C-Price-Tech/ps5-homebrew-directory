@@ -110,6 +110,69 @@ body {
 
 .disclaimer p { margin: 0; }
 
+/* Live Feed */
+.live-feed {
+  margin: 24px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 0;
+}
+
+.feed-title {
+  font-size: 1rem;
+  color: var(--text-dim);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.feed-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feed-item {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--surface-2);
+}
+
+.feed-item:last-child { border-bottom: none; }
+
+.feed-date {
+  font-size: 0.8rem;
+  color: var(--text-dim);
+  min-width: 70px;
+}
+
+.feed-project {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.feed-version {
+  font-size: 0.8rem;
+  color: var(--accent);
+  background: var(--surface-2);
+  padding: 2px 8px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.feed-notes {
+  flex: 1;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+}
+
+.feed-notes a {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
 /* Filters */
 .filters {
   display: flex;

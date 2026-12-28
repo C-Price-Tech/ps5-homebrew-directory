@@ -1672,5 +1672,71 @@
       "verified_date": "2026-12-27"
     }
   ],
-  "needs_verification": []
+  "needs_verification": [],
+  "feed": [
+    {
+      "id": "feed-001",
+      "date": "2026-12-28",
+      "project": "kstuff-ng",
+      "version": "v1.06",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "notes": "PS5 kstuff payload now supports firmware 1.00 through 14.42. Built on sleirsgoevy's original kstuff, with work from mja00 and Fenix46. Enables kernel access on the newest PS5 firmware."
+    },
+    {
+      "id": "feed-002",
+      "date": "2026-12-27",
+      "project": "ElNino",
+      "version": "14.00-14.42 chain",
+      "url": "https://github.com/BreadJS/elnino",
+      "notes": "WebKit + kernel jailbreak chain for PS5 firmware 14.00–14.42 by BreadJS, Ascend & GK1899. Runs in the PS5 browser, no PC required."
+    },
+    {
+      "id": "feed-003",
+      "date": "2026-12-26",
+      "project": "ElNino Autoloader",
+      "version": "v1.0.6",
+      "url": "https://github.com/eymenhuda/elnino-autoloader",
+      "notes": "Offline homescreen autoloader for ElNino on PS5 14.00–14.42. Caches the jailbreak chain locally via AppCache — no PC, DNS, or web server needed after install."
+    },
+    {
+      "id": "feed-004",
+      "date": "2026-12-25",
+      "project": "VI-Patch",
+      "version": "v01.002.002 support",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "notes": "Patches for GTA VI PS5 (PPSA38500) via PS Patch System or VI-Patch Payload. Supports game versions v01.002.001 and v01.002.002."
+    },
+    {
+      "id": "feed-005",
+      "date": "2026-12-24",
+      "project": "ps5-vicefx",
+      "version": "FSR4 + frame gen",
+      "url": "https://github.com/windystrife/ps5-vicefx",
+      "notes": "FSR4 upscaling, frame generation (MOTION/FSR3/LSFG), film LUTs, trainer, and VI-Patch integration for GTA VI on PS5 / PS5 Pro."
+    },
+    {
+      "id": "feed-006",
+      "date": "2026-12-23",
+      "project": "VIModLoader",
+      "version": "01.003.001 tested",
+      "url": "https://github.com/flashierpeak/VIModLoader",
+      "notes": "Runs PC mods (.asi/.dll) for GTA VI on PS5 from a folder. Mod management via console browser. Tested on firmware 14.42 with game version 01.003.001."
+    },
+    {
+      "id": "feed-007",
+      "date": "2026-12-22",
+      "project": "Save Garage",
+      "version": "GTA VI save editor",
+      "url": "https://github.com/NotHGM/save-garage",
+      "notes": "Free, open-source save editor for GTA VI story mode on PS5 and Xbox. Money, guns, cars, outfits, stats, levels, 100% checklist. No jailbreak required."
+    },
+    {
+      "id": "feed-008",
+      "date": "2026-12-21",
+      "project": "Console Homebrew Hub",
+      "version": "PS5 all-in-one",
+      "url": "https://bsk193.github.io/console-homebrew-hub/ps5/payloads/",
+      "notes": "All-in-one PS5 homebrew environment with KStuff, FTP, ps5debug-NG, plugin manager, and Itemzflow integration."
+    }
+  ]
 }

@@ -151,6 +151,7 @@
       })
       .then(function (data) {
         links = Array.isArray(data.links) ? data.links : [];
+        renderFeed(data.feed);
         renderFirmwareChips();
         renderTagChips();
         render();
@@ -162,6 +163,34 @@
         emptyEl.textContent = "Failed to load links directory.";
         console.error(err);
       });
+  }
+
+  function renderFeed(feedItems) {
+    const feedEl = document.getElementById("feed-list");
+    if (!feedEl) return;
+    feedEl.innerHTML = "";
+
+    const items = Array.isArray(feedItems) ? feedItems : [];
+
+    items.forEach(function (item) {
+      const li = document.createElement("li");
+      li.className = "feed-item";
+      li.setAttribute("role", "listitem");
+
+      const projectName = escapeHtml(item.project || "");
+      const projectUrl = escapeHtml(item.url || "");
+      const version = escapeHtml(item.version || "");
+      const date = escapeHtml(item.date || "");
+      const notes = escapeHtml(item.notes || "");
+
+      li.innerHTML =
+        '<time class="feed-date" datetime="' + date + '">' + date + '</time>' +
+        '<a class="feed-project" href="' + projectUrl + '" target="_blank" rel="noopener noreferrer" aria-label="' + projectName + ' (opens in new window)">' + projectName + '</a>' +
+        (version ? '<span class="feed-version">' + version + '</span>' : '') +
+        '<p class="feed-notes">' + notes + '</p>';
+
+      feedEl.appendChild(li);
+    });
   }
 
   function renderFirmwareChips() {
