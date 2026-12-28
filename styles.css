@@ -134,8 +134,6 @@ body {
   border-radius: var(--radius);
   padding: 16px;
   background: var(--surface);
-  position: sticky;
-  top: 16px;
 }
 
 .feed-title {
